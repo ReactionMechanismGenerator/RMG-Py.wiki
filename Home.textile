@@ -1,3 +1,1 @@
-This is a forked repository. Have a look at
-        "rwest's RMG-Py wiki":/rwest/RMG-Py
-        for more information.
+Read the documentation "here":http://greengroup.github.com/RMG-Py/
