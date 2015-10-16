@@ -1,1 +1,1 @@
-Read the documentation "here":http://greengroup.github.com/RMG-Py/
+Read the documentation "here":http://reactionmechanismgenerator.github.io/RMG-Py/
