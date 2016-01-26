@@ -1,4 +1,4 @@
-You must begin with (Anaconda)[http://www.continuum.io/downloads] with Python 2.7 installed.  Then install `conda-build`  and `anaconda-client` if needed:
+You must begin with [Anaconda](http://www.continuum.io/downloads) with Python 2.7 installed.  Then install `conda-build`  and `anaconda-client` if needed:
 
 ```
 conda install conda-build
@@ -44,7 +44,7 @@ In order for the Anaconda environment or the RMG-related binaries to work succes
 
 A larger repo of conda-recipes for a variety of packages can be found at http://github.com/conda/conda-recipes
 
-For more information on how to create a build recipe or use one, visit the Conda documentation page here: http://conda.pydata.org/docs/building/recipe.html
+For more information on how to create a build recipe or use one, scroll down to that section on this page.
 
 **Note**: It is helpful to first search [Anaconda.org](http://anaconda.org) or PyPI for anaconda or pip packages before trying to compile dependencies by yourself. Often there is a prebuilt package that you can copy to RMG's channel instead of having to build your own. Be sure to test them to see if they are working.
 
@@ -80,3 +80,19 @@ where `package_name` is replaced by whatever package you just built.  This will 
 To delete a malformed or deprecated package, use the command:
 
 `anaconda remove channelname/pkg/version`
+
+## How to build a conda recipe
+For more info visit the Conda documentation page here: http://conda.pydata.org/docs/building/recipe.html
+
+Typically the recipe is a folder called `pkg_name` and contains the following files:
+
+ - `meta.yaml` describes dependencies and tests for the package binary as well as OS specific flags
+    - This typically just refers to a location where you can download the package source code from, such as a    github, svn, or http location
+    - In other cases, like with our RMG-Py or PyDAS code, we actually store these files along with the source code, and don't have to have a url for downloading the source code.  You can still go outside the folder and build the package with the same command.
+
+- `build.sh` is the unix style build script
+- `bld.bat` is the windows style build script
+
+You can build the package by going to the folder right outside `pkg_name` folder and typing the command
+
+`conda build pkg_name` 
