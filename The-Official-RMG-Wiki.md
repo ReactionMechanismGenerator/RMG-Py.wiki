@@ -1,9 +1,3 @@
-
-
-
-
-# The Official RMG Wiki
-
 The purpose of this wiki is to provide information relevant for developers and users not found in the documentation. For other information, please see the links below:
  
 - Read the [Documentation](http://reactionmechanismgenerator.github.io/RMG-Py/)
