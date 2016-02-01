@@ -28,6 +28,9 @@ echo -e "[build]\ncompiler=mingw32" > Lib/distutils/distutils.cfg
 ```
 
 ## Creating RMG-related Binaries
+
+**Major Note**: Make sure to `make clean` before doing any `conda-build` commands, because otherwise precompiled files may inflate the final package size of your anaconda binary.
+
 For RMG-related source code to be compiled into a binary, first clone the repo (here we use the example `PyDAS`).  Then in the directory outside of that repo and the same directory you did the cloning, type the command
 
 ```
