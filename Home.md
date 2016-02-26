@@ -8,7 +8,7 @@ The purpose of this wiki is to provide information relevant for developers and u
 
 ## Interactive Websites
 - [rmg.mit.edu](http://rmg.mit.edu/): Visualize models, search for kinetics and thermochemistry, view the databases. etc.
-- [rmg.coe.neu.edu](http://rmg.coe.neu.edu/): Mirror of rmg.mit.edu, usually with older version
+- [rmg.coe.neu.edu](http://rmg.coe.neu.edu/): Mirror of rmg.mit.edu, usually with older version, currently (2016-02-26) broken.
 
 ## Additional Guides
 - [RMG Study Group Presentations](http://cheme.scripts.mit.edu/green-group/rmg/): A collection of presentations on how to use RMG, Git, and other relevant topics
