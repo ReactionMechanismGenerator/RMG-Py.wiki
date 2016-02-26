@@ -22,4 +22,5 @@ At the end of the simulation, 5 files will be generated in the folder that conta
 * func.profile.dot.ps2
 
 *Warning*
-If `func` multiple times, than the a profiling study will be done for each iteration separately. In the next iteration, the results of the previous iteration will be overridden. Hence, at the end of the simulation, only the files of the last profiling study will be available.
+
+If `func` is called multiple times, than the profiling study will be repeated for each iteration separately. In the next iteration, the results of the previous iteration will be overridden. Hence, at the end of the simulation, only the files of the last profiling study will be available.
