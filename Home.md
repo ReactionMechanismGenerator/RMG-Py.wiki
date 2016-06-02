@@ -10,6 +10,15 @@ The purpose of this wiki is to provide information relevant for developers and u
 - [rmg.mit.edu](http://rmg.mit.edu/): Visualize models, search for kinetics and thermochemistry, view the databases. etc.
 - [rmg.coe.neu.edu](http://rmg.coe.neu.edu/): Mirror of rmg.mit.edu, usually with older version, currently (2016-02-26) broken.
 
-## Additional Guides
+## Additional Guides and wiki pages
 - [RMG Study Group Presentations](http://cheme.scripts.mit.edu/green-group/rmg/): A collection of presentations on how to use RMG, Git, and other relevant topics
+- [[Programming Style Guide|Programming-Style-Guide]]: How to capitalizeYourVariableNames etc.
+- [[Running RMG in parallel|Running-RMG-in-parallel-with-a-SLURM-scheduler]] using a SLURM scheduler
+- [[Setting up the RMG website|Setting-up-RMG-website]] as seen at http://rmg.mit.edu
+- [[Adding reaction families|Adding-reaction-families]] to the database and RMG source code.
+
+### Anaconda
+- [[Using and creating Anaconda environments|Using-and-Creating-Anaconda-Environments]]
+- [[Creating Anaconda binary packages|Creating-Anaconda-Binary-Packages]]
+- [[Creating Anaconda binary packages for Windows|Creating-Anaconda-Binary-Packages-for-Windows]]
 
