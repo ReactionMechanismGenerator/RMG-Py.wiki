@@ -48,6 +48,8 @@ conda build pydot
 
 If successful, Anaconda will write that the build is successful in your terminal or command prompt and then tell you to upload it to a relevant channel.
 
+The physical copy of the binary will be stored inside your anaconda folder here: `~/anaconda/conda-bld/linux-64` (replace `linux-64` with the operating system you are using).
+
 ## Building Binaries for RMG Dependencies
 
 In order for the Anaconda environment or the RMG-related binaries to work successfully, we compile and store all relevant dependencies on the [RMG channel on Anaconda.org](http://anaconda.org/rmg).  Some of these recipes can be found in the conda-recipes repo: http://github.com/ReactionMechanismGenerator/conda-recipes 
