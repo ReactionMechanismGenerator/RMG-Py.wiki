@@ -48,7 +48,7 @@ conda build pydot
 
 If successful, Anaconda will write that the build is successful in your terminal or command prompt and then tell you to upload it to a relevant channel.
 
-The physical copy of the binary will be stored inside your anaconda folder here: `~/anaconda/conda-bld/linux-64` (replace `linux-64` with the operating system you are using).
+The physical copy of the binary will be stored inside your anaconda folder here: `~/anaconda/conda-bld/linux-64` (replace `linux-64` with the operating system you are using).  When anaconda is trying to package, it creates a temporary environment in `~/anaconda/envs/_build` to try to build and test the package. Going into the `_build` environment folder can sometimes help debug problematic binary builds.
 
 ## Building Binaries for RMG Dependencies
 
