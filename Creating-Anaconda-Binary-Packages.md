@@ -85,11 +85,25 @@ The `--force` flag is optional for when you want to overwrite a package
 To fully test the package after you upload it, run the command
 
 ```
-conda create --name package_name_env package_name
+conda create --name package_name_test_env package_name
 source activate package_name
 ```
 
 where `package_name` is replaced by whatever package you just built.  This will create a fresh environment with only the single package on it.  Then you can open a python prompt or type additional commands to test your package.
+
+Make sure to check that the package is sourced from the package you just created by typing
+
+```
+source activate package_name_test_env
+conda list
+```
+
+to verify the source of the package.  If the source is not from your own channel or local compiled binary, you may need to clean the anaconda cache by typing the following (you can also clean the rest of the cache if you so choose):
+
+```
+conda clean --tarballs
+conda clean --packages
+```
 
 To delete a malformed or deprecated package, use the command:
 
