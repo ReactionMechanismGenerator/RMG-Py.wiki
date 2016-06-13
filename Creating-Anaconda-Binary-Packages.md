@@ -98,11 +98,10 @@ source activate package_name_test_env
 conda list
 ```
 
-to verify the source of the package.  If the source is not from your own channel or local compiled binary, you may need to clean the anaconda cache by typing the following (you can also clean the rest of the cache if you so choose):
+to verify the source of the package.  If the source is not from your own channel or local compiled binary, you may need to clean the anaconda cache by typing the following to clean everything:
 
 ```
-conda clean --tarballs
-conda clean --packages
+conda clean --all
 ```
 
 To delete a malformed or deprecated package, use the command:
