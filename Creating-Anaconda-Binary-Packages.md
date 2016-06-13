@@ -101,3 +101,5 @@ Typically the recipe is a folder called `pkg_name` and contains the following fi
 You can build the package by going to the folder right outside `pkg_name` folder and typing the command
 
 `conda build pkg_name` 
+
+A list of conda `ENVIRONMENT_VARIABLES` can be used in all the recipe files to direct to the proper folders and binaries: a detailed list of these variables can be found at http://conda.pydata.org/docs/building/environment-vars.html
