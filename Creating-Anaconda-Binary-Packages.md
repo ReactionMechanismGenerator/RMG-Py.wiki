@@ -39,6 +39,13 @@ git clone https://github.com/ReactionMechanismGenerator/PyDAS/
 conda build PyDAS
 ```
 
+If the recipe is pre-made (such as from the conda-recipes repo http://github.com/ReactionMechanismGenerator/conda-recipes), you will not need to download the source code.  You can compile the package by simply being in the parent directory of the recipe folder.
+
+```
+cd ~/Code/conda-recipes
+conda build pydot
+```
+
 If successful, Anaconda will write that the build is successful in your terminal or command prompt and then tell you to upload it to a relevant channel.
 
 ## Building Binaries for RMG Dependencies
