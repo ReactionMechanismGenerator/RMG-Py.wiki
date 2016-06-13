@@ -69,7 +69,7 @@ Alternatively if you are uploading to the [RMG channel on Anaconda.org](http://a
 
 `anaconda upload location_of_package/packagename_version_.tar.bz2 -u RMG --force`
 
-Note that you will need to be an Admin or part of the RMG user group to upload to the RMG channel on Anaconda.
+Note that you will need to be an Admin or part of the RMG organization on Anaconda to upload to the RMG channel on Anaconda.  The instructions for adding new organization owners can be found [here](https://docs.continuum.io/anaconda-cloud/using#Organizations).
 
 The `--force` flag is optional for when you want to overwrite a package
 
