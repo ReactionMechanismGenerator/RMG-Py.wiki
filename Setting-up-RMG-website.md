@@ -29,7 +29,8 @@ When you rebuild any `Model` class within a models.py file, you have to recreate
 * First rebuild the sql database for that module.  For instance if you changed `rmgweb/rmg/models.py`, the module name is `rmg`
 
 ```
-python manage.py sqlall rmg
-python manage.py migrate
+python manage.py sqlclear rmg
+python manage.py sql rmg
+python manage.py syncdb
 python manage.py runserver
 ```
