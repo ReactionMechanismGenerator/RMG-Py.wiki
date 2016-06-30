@@ -16,6 +16,7 @@ The purpose of this wiki is to provide information relevant for developers and u
 - [[Running RMG in parallel|Running-RMG-in-parallel-with-a-SLURM-scheduler]] using a SLURM scheduler
 - [[Setting up the RMG website|Setting-up-RMG-website]] as seen at http://rmg.mit.edu
 - [[Adding reaction families|Adding-reaction-families]] to the database and RMG source code.
+- [[Updating the documentation|Updating-Documentation]] available at http://reactionmechanismgenerator.github.io/RMG-Py/
 
 ### Anaconda
 - [[Using and creating Anaconda environments|Using-and-Creating-Anaconda-Environments]]
