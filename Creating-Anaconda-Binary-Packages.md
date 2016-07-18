@@ -124,4 +124,6 @@ You can build the package by going to the folder right outside `pkg_name` folder
 
 `conda build pkg_name` 
 
+Use the argument `--no-include-recipe` to not include the recipe in the finished binary, which includes most of the source files and could bloat the package size.
+
 A list of conda `ENVIRONMENT_VARIABLES` can be used in all the recipe files to direct to the proper folders and binaries: a detailed list of these variables can be found at http://conda.pydata.org/docs/building/environment-vars.html
