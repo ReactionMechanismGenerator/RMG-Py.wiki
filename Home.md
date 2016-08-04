@@ -20,6 +20,7 @@ The purpose of this wiki is to provide information relevant for developers and u
 - [[Programming Style Guide|Programming-Style-Guide]]: How to capitalizeYourVariableNames etc.
 - [[Setting up the RMG website|Setting-up-RMG-website]] as seen at http://rmg.mit.edu
 - [[How to Update the Documentation|Updating-Documentation]] available at http://reactionmechanismgenerator.github.io/RMG-Py/
+- [[How to Package New Releases|How-to-Package-a-New-RMG-Release]]
 
 ### Anaconda
 - [[Using and creating Anaconda environments|Using-and-Creating-Anaconda-Environments]]
