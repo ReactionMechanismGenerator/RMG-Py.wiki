@@ -10,14 +10,16 @@ The purpose of this wiki is to provide information relevant for developers and u
 - [rmg.mit.edu](http://rmg.mit.edu/): Visualize models, search for kinetics and thermochemistry, view the databases. etc.
 - [rmg.coe.neu.edu](http://rmg.coe.neu.edu/): Mirror of rmg.mit.edu, usually with older version, currently (2016-02-26) broken.
 
-## Additional Guides and wiki pages
+## User Guides
 - [RMG Study Group Presentations](http://cheme.scripts.mit.edu/green-group/rmg/): A collection of presentations on how to use RMG, Git, and other relevant topics
+- [[Running RMG in Parallel Mode|Running-RMG-in-parallel-with-a-SLURM-scheduler]] using a SLURM scheduler
+- [[Reaction Centered Reduction of RMG-generated Models|Reaction-centered-reduction-of-RMG-generated-kinetic-models]]
+- [[Adding New Reaction Families|Adding-reaction-families]] to the database and RMG source code.
+
+## Developer Guides
 - [[Programming Style Guide|Programming-Style-Guide]]: How to capitalizeYourVariableNames etc.
-- [[Running RMG in parallel|Running-RMG-in-parallel-with-a-SLURM-scheduler]] using a SLURM scheduler
 - [[Setting up the RMG website|Setting-up-RMG-website]] as seen at http://rmg.mit.edu
-- [[Adding reaction families|Adding-reaction-families]] to the database and RMG source code.
-- [[Updating the documentation|Updating-Documentation]] available at http://reactionmechanismgenerator.github.io/RMG-Py/
-- [[Reaction centered reduction of RMG-generated models|Reaction-centered-reduction-of-RMG-generated-kinetic-models]]
+- [[How to Update the Documentation|Updating-Documentation]] available at http://reactionmechanismgenerator.github.io/RMG-Py/
 
 ### Anaconda
 - [[Using and creating Anaconda environments|Using-and-Creating-Anaconda-Environments]]
