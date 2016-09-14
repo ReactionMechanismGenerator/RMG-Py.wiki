@@ -1,4 +1,4 @@
-Nick previously made a wiki on [how to use RMG-Py in parallel with SLURM scheduler](https://github.com/ReactionMechanismGenerator/RMG-Py/wiki/Running-RMG-in-parallel-with-a-SLURM-scheduler). Since a lot of systems are still using SGE scheduler, this wiki is going to give an example of submitting a RMG-Py job when you have SGE scheduler.
+Nick previously made a wiki on [how to use RMG-Py in parallel with SLURM scheduler](https://github.com/ReactionMechanismGenerator/RMG-Py/wiki/Running-RMG-in-parallel-with-a-SLURM-scheduler). Since some servers are still using SGE scheduler, this wiki is going to give an example of submitting a RMG-Py job when you have SGE scheduler.
 
 In order to help understand, the example job is also named `min_par` reserving 24 CPUs on a single node (`#$ -pe singlenode 24`), but uses only 12 workers (= 12 CPUs) in parallel during the RMG-Py simulation.
 
