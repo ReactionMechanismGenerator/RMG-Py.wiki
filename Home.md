@@ -12,7 +12,7 @@ The purpose of this wiki is to provide information relevant for developers and u
 
 ## User Guides
 - [RMG Study Group Presentations](http://cheme.scripts.mit.edu/green-group/rmg/): A collection of presentations on how to use RMG, Git, and other relevant topics
-- [[Running RMG in Parallel Mode|Running-RMG-in-parallel-with-a-SLURM-scheduler]] using a SLURM scheduler
+- Running RMG in Parallel Mode [[using a SLURM scheduler|Running-RMG-in-parallel-with-a-SLURM-scheduler]]
 - [[Reaction Centered Reduction of RMG-generated Models|Reaction-centered-reduction-of-RMG-generated-kinetic-models]]
 - [[Adding New Reaction Families|Adding-reaction-families]] to the database and RMG source code.
 
