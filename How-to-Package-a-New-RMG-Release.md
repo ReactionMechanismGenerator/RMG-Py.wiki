@@ -14,6 +14,7 @@ For the next major release (post parallelization), I recommend updating both RMG
   - For PyDQED: `PyDQED/setup.py`, `PyDQED/pydqed.pyx`   
   - For PyDAS: `PyDAS/pydas/version.py` 
 1. Create new release notes in the documentation for the version: `RMG-Py/documentation/source/users/rmg/releaseNotes.rst`
+1. Make sure main copyright stamps to reflect year change: `RMG-Py/COPYING.txt`
 2. Compile new PDF documentation from source for the release by going into documentation folder and using the command `make latexpdf`.  Replace the previous documentation pdfs in the `RMG-Py/documentation` folder.  Create a commit that states that PDF documentation for release X.Y.Z has been updated.   (Note that RMG-Py, PyDAS, and PyDQED repos all have documentation.  RMG-database does not.)
 3. Update the online documentation too (see the wiki page for details: https://github.com/ReactionMechanismGenerator/RMG-Py/wiki/Updating-Documentation)
 3. Test that everything works correctly.  You may want to test that the Anaconda binary for the repo compiles correctly at this point in time and that the packages run properly on a clean anaconda environment.
