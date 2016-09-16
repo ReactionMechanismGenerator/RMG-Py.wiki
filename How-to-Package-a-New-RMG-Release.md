@@ -18,12 +18,14 @@ For the next major release (post parallelization), I recommend updating both RMG
 2. Compile new PDF documentation from source for the release by going into documentation folder and using the command `make latexpdf`.  Replace the previous documentation pdfs in the `RMG-Py/documentation` folder.  Create a commit that states that PDF documentation for release X.Y.Z has been updated.   (Note that RMG-Py, PyDAS, and PyDQED repos all have documentation.  RMG-database does not.)
 3. Update the online documentation too (see the wiki page for details: https://github.com/ReactionMechanismGenerator/RMG-Py/wiki/Updating-Documentation) and update latest version number at http://reactionmechanismgenerator.github.io/.
 3. Test that everything works correctly.  You may want to test that the Anaconda binary for the repo compiles correctly at this point in time and that the packages run properly on a clean anaconda environment.
-Typical testing procedure in Mac and Linux can follow:
+
+> Typical testing procedure in Mac and Linux can follow:
 ```
 conda create --name rmg_test -c rmg rmg=X.Y.Z
 source activate rmg_test
 rmg.py input.py
 ```
+
 3. (Testing and checks before this step is VERY CRITICAL. All future references to this release will point to this tagged commit, so you must be absolutely sure that the release is ready.) Create a new empty commit on the repository of the release titled i.e. `git commit --allow-empty -m "RMG-Py vX.Y.Z release"` (see 
 https://github.com/ReactionMechanismGenerator/RMG-Py/commit/643719b76c846031f64ddf3c74346af9591329d6)
 4. Go to the [[releases tab|https://github.com/ReactionMechanismGenerator/RMG-Py/releases]] of the repository and click the 'Draft a new release' button.  Tag the version with the string `X.Y.Z`  and create the release title `RMG-Py vX.Y.Z`
