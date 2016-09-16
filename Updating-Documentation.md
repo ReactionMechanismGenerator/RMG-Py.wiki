@@ -22,8 +22,15 @@ You can also `make latexpdf` to generate a huge PDF.
 Once you are satisfied with how everything looks, you may publish the HTML to the official website at http://reactionmechanismgenerator.github.io/RMG-Py.
 For this you will need proper priviliges at github.com (push access to ReactionMechanismGenerator/RMG-Py).
 
+If publishing for the first time from this repository, and you don't have `gh-pages` (a branch of RMG-Py) locally, run command
 
-If publishing for the first time from this repository, enter the command
+```
+git fetch official gh-pages
+git checkout -b gh-pages official/gh-pages
+git checkout -
+```
+
+Then set up for publishing by the command
 ```
 make setup_github_pages
 ```
