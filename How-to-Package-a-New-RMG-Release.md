@@ -24,6 +24,7 @@ For the next major release (post parallelization), I recommend updating both RMG
 conda create --name rmg_test -c rmg rmg=X.Y.Z
 source activate rmg_test
 rmg.py input.py
+source deactivate
 ```
 
 3. (Testing and checks before this step is VERY CRITICAL. All future references to this release will point to this tagged commit, so you must be absolutely sure that the release is ready.) Create a new empty commit on the repository of the release titled i.e. `git commit --allow-empty -m "RMG-Py vX.Y.Z release"` (see 
