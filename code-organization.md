@@ -1,3 +1,5 @@
+This page is meant to provide an overview of the major functioning of RMG and why it works that way. This should be a good reference to jumpstart developers' contributions to the project.
+
 #Overview 
 
 The entire RMG project is broken down into a [database](https://github.com/ReactionMechanismGenerator/RMG-database) and [python code](https://github.com/ReactionMechanismGenerator/RMG-Py). These are in separate github repositories since additions of data often don't require code alterations and vise versa. This is not always the case. When using source code, it is best to have up to date versions of both as incompatibilities can arise. 
