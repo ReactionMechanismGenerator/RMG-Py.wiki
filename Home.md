@@ -12,6 +12,8 @@ The purpose of this wiki is to provide information relevant for developers and u
 - [rmg.coe.neu.edu](http://rmg.coe.neu.edu/): Mirror of rmg.mit.edu, usually with older version, currently (2016-02-26) broken.
 
 ## User Guides
+
+- The main [rmg user guide](http://reactionmechanismgenerator.github.io/RMG-Py/) should contain information for how users should use software. If you have github pushing permissions, you can easily edit the documentation and commit it on the `documentation` branch from your web browser in [this directory](https://github.com/ReactionMechanismGenerator/RMG-Py/tree/documentation/documentation/source/users). You then can create a pull request to the master branch. This will provide better availability of your contribution.
 - [RMG Study Group Presentations](http://cheme.scripts.mit.edu/green-group/rmg/): A collection of presentations on how to use RMG, Git, and other relevant topics
 - Running RMG in Parallel Mode [[using a SLURM scheduler|Running-RMG-in-parallel-with-a-SLURM-scheduler]] or [[using a SGE scheduler|Running-RMG-in-parallel-with-a-SGE-scheduler]]
 - [[Reaction Centered Reduction of RMG-generated Models|Reaction-centered-reduction-of-RMG-generated-kinetic-models]]
