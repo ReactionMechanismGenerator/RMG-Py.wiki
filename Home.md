@@ -1,4 +1,5 @@
-# Welcome to the Official RMG Wiki
+# Welcome to the Official RMG Wiki/Developer's Guide
+
 
 The purpose of this wiki is to provide information relevant for developers and users not found in the documentation. For other information, please see the links below:
  
@@ -17,6 +18,7 @@ The purpose of this wiki is to provide information relevant for developers and u
 - [[Adding New Reaction Families|Adding-reaction-families]] to the database and RMG source code.
 
 ## Developer Guides
+- [[RMG code organization explanations|code-organization]]: Explanations on the structure of RMG
 - [[Programming Style Guide|Programming-Style-Guide]]: How to capitalizeYourVariableNames etc.
 - [[Setting up the RMG website|Setting-up-RMG-website]] as seen at http://rmg.mit.edu
 - [[How to Update the Documentation|Updating-Documentation]] available at http://reactionmechanismgenerator.github.io/RMG-Py/
