@@ -1,3 +1,6 @@
+This wiki section has been integrated into the RMG documentation in users/rmg/database/modification.rst
+
+
 As well as the RMG-database, (unfortunately) there are several places in the RMG-Py source code where reaction family details are hard-coded. You should check all these when you create a new reaction family. Here are some of the places:
 
 - rmgpy.data.kinetics.family
