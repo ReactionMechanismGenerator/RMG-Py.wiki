@@ -3,6 +3,14 @@ The documentation is made by [Sphinx](http://www.sphinx-doc.org), so look there 
 You then use various `make` targets starting in the `documentation` folder to create and upload the documentation.
 You can learn more by reading the [documentation Makefile](https://github.com/ReactionMechanismGenerator/RMG-Py/blob/master/documentation/Makefile). This is mostly like the standard sphinx makefile, but with some additional targets `setup_github_pages`, `publish`, and `clean`, for easily or automatically uploading the results.
 
+# Changing documentation from github.com
+
+If you have github pushing permissions, you can easily edit the documentation and commit it on the `documentation` branch from your web browser in this directory. You then can create a pull request to the master branch. This will provide better availability of your contribution.
+
+If you are super confident that you will do everything properly, you can edit the `gh-pages` branch directly and view your changes [online](http://reactionmechanismgenerator.github.io/RMG-Py). Still, make sure to pull request it to `master` so no one accidentally deletes your effort. 
+
+# Checking locally on changes
+
 First ensure you're in the right place, and have installed sphinx in your conda environment
 ```
 cd RMG-Py
@@ -53,3 +61,8 @@ If you wish to automate all this, eg. have a bot do it after every commit to the
 
 Note that the Makefile does not currently upload any LaTeXed PDFs, only the HTML.
 
+# adding pages in documentation
+
+When adding a page to the documentation, you need to manually reference it from the table of contents, or people will struggle finding it. For example, if you create a file `howToMakeANewFile.rst` in the documentation, you will want to add `howToMakeANewFile` to the `index.rst` file which is in the same directory. 
+
+If this is not done, people will be able to utilize all your hard work. 
