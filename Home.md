@@ -22,7 +22,7 @@ The purpose of this wiki is to provide information relevant for developers not f
 - [[Setting up the RMG website|Setting-up-RMG-website]] as seen at http://rmg.mit.edu
 - [[How to Update the Documentation|Updating-Documentation]] available at http://reactionmechanismgenerator.github.io/RMG-Py/
 - [[How to Package New Releases|How-to-Package-a-New-RMG-Release]]
-
+- [[simultaneous update of database and RMG-Py|simultaneous-update-of-database-and-RMG-Py]]
 ### Anaconda
 - [[Using and creating Anaconda environments|Using-and-Creating-Anaconda-Environments]]
 - [[Creating Anaconda binary packages|Creating-Anaconda-Binary-Packages]]
