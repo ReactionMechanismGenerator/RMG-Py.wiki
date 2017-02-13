@@ -1,0 +1,16 @@
+### [[Home|Home]]
+
+### RMG
+- [[Code Organization|code organization]]
+- [[Programming Style Guide|Programming Style Guide]]
+- [[Creating a New Release|How to Package a New RMG Release]]
+- [[Updating Documentation|Updating Documentation]]
+- [[RMG-website Local Setup|Setting up RMG website]]
+
+### Anaconda
+- [[Creating Binary Packages|Creating Anaconda Binary Packages]]
+- [[Creating Windows Packages|Creating Anaconda Binary Packages for Windows]]
+- [[Creating Environments|Using and Creating Anaconda Environments]]
+
+### Github/Travis
+- [[Simultaneous Update of RMG-Py and database|simultaneous update of database and RMG Py]]
