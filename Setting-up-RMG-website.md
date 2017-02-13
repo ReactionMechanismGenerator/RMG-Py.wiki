@@ -6,7 +6,7 @@ The following command will update your `rmg_env` environment with the necessary 
 ```
 source activate rmg_env
 cd RMG-website
-conda env update
+conda env update -f environment.yml
 ```
 
 You may need to update django to 1.8.5 manually because we only have 1.8.4 on the anaconda channel:
@@ -15,32 +15,26 @@ You may need to update django to 1.8.5 manually because we only have 1.8.4 on th
 pip install django==1.8.5
 ```
 
-In order to get the web server running, you must first create a secret key for
-Django. This key should be placed in the file `rmgweb/secretsettings.py`. An
-example of such a file, `rmgweb/secretsettings.py.example`, is available. The
-easiest way to generate a secret key is to initialize a dummy Django project
-and copy its secret key from the `settings.py` file, or visit a site such as 
-http://www.miniwebtool.com/django-secret-key-generator/. If you are only 
-developing locally, then you can simply move the `rmgweb/secretsettings.py.example`
-file to `rmgweb/secretsettings.py`; however, in production environments you are
-strongly urged to use a custom key.
+In order to get the web server running, you must first create a `secretsettings.py` file. This file is intended to hold settings that are specific to a particular installation. An example file is provided in `rmgweb/secretsettings.py.example`. Make a copy of that file named `secretsettings.py`.
+
+Django uses a secret key for cryptographic signing, which is set in `secretsettings.py`. A dummy key is provided in the example file, which will work for basic use. For production environments, it is strongly recommended to generate a custom key. Instructions to generate a key using Python are provided in the example file, or you can use an online tool.
 
 If running the website for the first time, enter the commands
 ```
 cd RMG-website
-python manage.py syncdb
+python manage.py migrate
 python manage.py runserver
 ```
 
-The ``syncdb`` command may prompt you to create a superuser account, which you
-must do in order to develop in portions of the website that require user
-authentication.
+You may be prompted to create a superuser account, which you will need to access admin features in the website.
 
-Now the website should appear on your localhost, you can visit it in any browser using the url: http://127.0.0.1:8000/. The website may take some time to load at first, as the RMG database must be loaded from disk every time the web server is restarted.
+Now the website should appear on your localhost, you can visit it in any browser using the url: http://127.0.0.1:8000/. The website may take some time to load, as the RMG database must be loaded from disk every time the web server is restarted.
 
-When you rebuild any `Model` class within a models.py file, you have to recreate the sql tables.  Which is a huge pain and a bigger pain now that we upgraded to django 1.8.5.  
+When you rebuild any `Model` class within a models.py file, you have to modify the sql tables. This step is more complex now that django has moved to a migration model.
 
-First rebuild the sql database for that module.  For instance if you changed `rmgweb/rmg/models.py`, the module name is `rmg`.
+For production, it is necessary to create a migration. However, RMG-website has not fully transitioned to using migrations, so detailed instructions are not available at this point.
+
+For local development, it is possible to simply recreate the necessary database tables. For instance if you changed `rmgweb/rmg/models.py`, the module name is `rmg`.
 
 1. Generate sql commands for dropping the tables:
 
@@ -59,7 +53,7 @@ First rebuild the sql database for that module.  For instance if you changed `rm
 5. Regenerate the tables and start the server:
 
     ```
-    python manage.py syncdb
+    python manage.py migrate
     python manage.py runserver
     ```
 
