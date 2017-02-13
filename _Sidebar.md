@@ -13,4 +13,4 @@
 - [[Creating Environments|Using and Creating Anaconda Environments]]
 
 ### Github/Travis
-- [[Simultaneous Update of RMG-Py and database|simultaneous update of database and RMG Py]]
+- [[Simultaneous Update of RMG-Py and RMG-database|Simultaneous Update of RMG Py and RMG database]]
