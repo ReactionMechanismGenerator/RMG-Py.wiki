@@ -17,7 +17,7 @@ Groups are more general versions of molecules.  Unlike molecules groups permit e
 
 for example:  
 
-atom-number label GroupAtom unpaired-electrons bonds
+Atom-Number Label GroupAtom-Possibilities Unpaired-Electrons Bonds
 
      1       *1      R!H            u1         {2,T}
 
