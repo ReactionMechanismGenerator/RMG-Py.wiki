@@ -12,6 +12,8 @@ For example consider propargyl shown below. There are two possible resonance iso
 
 
 
+
+
 # RMG Representation
 
 # rdkit Representation
