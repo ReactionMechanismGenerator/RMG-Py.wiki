@@ -16,7 +16,7 @@ There are three options for logging in RMG. 'Quite', 'Verbose' and 'Debug'.
     Print information is same as log file.
     Compared to Verbose option, terminal will not only provide much more details about where to load kinetics family groups and rules, but also  provide details about how to find the specific kinetics group when kinetics family groups are loading. But it will only give us memory address, so it still need improvement to make more helpful for debug
 
-**Quite option**  
+**Quite option**
     Terminal will print nothing, so does RMG.log. But when there are some warnings and errors, terminal will print them, but will not output to RMG.log file.
 
     * how files, graphs, etc are saved
