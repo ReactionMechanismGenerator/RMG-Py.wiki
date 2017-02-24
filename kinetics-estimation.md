@@ -1,7 +1,8 @@
 Non-Pressure Dependent Kinetics Estimation:
+
 What reactions are considered and what rate parameters are generated are governed by the libraries, seed mechanisms and families set in the input file.  First when RMG starts, all reactions from any seed mechanisms and the associated rate information are included and used within the model.  As RMG runs, whenever a new reaction is generated for a given family any available libraries are first searched for rate parameter data if rate data is found it is used, otherwise it estimates the rate using the families directly.  
 
-Family based rate estimation:
+## Family based rate estimation:
 
 Family structure:  
 Families are composed of a tree or a series of trees whose nodes are groups.  Each tree branches independent segments usually defining the reactants and reaction related sites although the independent segments can in practice be on any independent properties.  Every Group is connected to at most 1 parent group and any number of child groups.  All child groups must be 
