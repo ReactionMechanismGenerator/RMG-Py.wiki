@@ -31,6 +31,7 @@ When a given reaction is examined every tree in the family is descended.  At eac
 
 ###Family Rate Estimation Process:  
 When the families are loaded first the the rate rules (associated with one group from each tree in the family) are loaded and placed at the corresponding locations in the tree.  Then training reactions are added by descending the trees and placing the rate data from each reaction at the associated combination node coordinates.  At this point averaging is done based on the distance from nodal coordinates.  This distance is defined as the sum of the distances between nodes for each tree.  
+
 For example:  
 [R3;doublebond_intra_pri_2H;radadd_intra_cddouble] is a distance of 1 away from   [Rn;doublebond_intra_pri_2H;radadd_intra_cddouble] because R3 is one node below Rn.  
 while 
