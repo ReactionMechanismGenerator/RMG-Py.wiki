@@ -16,10 +16,10 @@ Groups are more general versions of molecules.  Unlike molecules groups permit e
 
 for example  
 atom-number label GroupAtom unpaired-electrons bonds
-     1       *1      R!H            u1          {2,T}
-     2       *4      Ct             u0          {1,T} {3,S}
-     3       *6   [Cd,Ct,Cb]        u0          {2,S} {4,[D,T,B]}
-     4       *5   [Cd,Ct,Cb]        u0          {3,[D,T,B]} {5,S}
+     1       *1      R!H            u1         {2,T}
+     2       *4      Ct             u0         {1,T} {3,S}
+     3       *6   [Cd,Ct,Cb]        u0         {2,S} {4,[D,T,B]}
+     4       *5   [Cd,Ct,Cb]        u0         {3,[D,T,B]} {5,S}
      5       *2 [Cd,Cdd,Ct,CO,N,CS] u0         {4,S} {6,[D,T]}
      6       *3 [Cd,Ct,Od,Sd,Cdd,N] u0         {5,[D,T]}
 
@@ -31,12 +31,14 @@ When a given reaction is examined every tree in the family is descended.  At eac
 Family Rate Estimation Process:  
 When the families are loaded first the the rate rules (associated with one group from each tree in the family) are loaded and placed at the corresponding locations in the tree.  Then training reactions are added by descending the trees and placing the rate data from each reaction at the associated combination node coordinates.  At this point averaging is done based on the distance from nodal coordinates.  This distance is defined as the sum of the distances between nodes for each tree.  
 For example:  
-[R3;doublebond_intra_pri_2H;radadd_intra_cddouble] is a distance of 1 away from   [Rn;doublebond_intra_pri_2H;radadd_intra_cddouble] because R3 is one node below Rn
+[R3;doublebond_intra_pri_2H;radadd_intra_cddouble] is a distance of 1 away from   [Rn;doublebond_intra_pri_2H;radadd_intra_cddouble] because R3 is one node below Rn.  
 while 
 [R3;doublebond_intra_pri_2H;radadd_intra_cddouble] is a distance of 2 away from [R3;doublebond_intra_pri;radadd_intra]
-because doublebond_intra_pri is one away from doublebond_intra_pri_2H and radadd_intra is a distance of one away from radadd_intra_cddouble
+because doublebond_intra_pri is one away from doublebond_intra_pri_2H and radadd_intra is a distance of one away from radadd_intra_cddouble.  
 
-In terms of these distances for each node in the tree the data present at the closest node with a rule or training reaction is placed at that node in the tree, if two or more nodes having original rate data are equal distances away the geometrical average of the data at these nodes is placed at that node.  In this way rate information is placed at every node in the tree.  
+In terms of these distances for each node in the tree the data present at the closest node with a rule or training reaction is placed at that node in the tree, if two or more nodes having original rate data are equal distances away the geometrical average of the data at these nodes is placed at that node.  In this way rate information is placed at every node in the tree.  When rate data is requested for a reaction from a given family it then descends all of the trees and takes the rate information present at its final nodal coordinates.  
+
+
 
 
 * group/rate rules/libraries/ etc. (may already be in main documentation)    
