@@ -40,7 +40,10 @@ The __str__ function returns a neatly arranged chemical reaction with reactants 
 The __reduce__ function is a  helper function used when pickling an object.
 
 ##tochemkin
-__toChemkin__ function takes three arguments *self* , *speciesList* , *kinetics* and it converts the RMG Reaction object to a Cantera Reaction object with the appropriate reaction class. From kinetics module, various models are imported, for example, Arrhenius, ArrheniusEP and cantera is also imported. Creating an empty list that will be filled with species later as *speciesList*
+__toChemkin__ function takes three arguments *self* , *speciesList* , *kinetics* and returns the chemkin-formatted string for this reaction. If `kinetics` is set to True, the chemkin format kinetics will also be returned (requires the `speciesList` to figure out third body colliders).Otherwise, only the reaction string will be returned.
+
+##toCantera
+The __tocantera__ function converts the RMG Reaction object to a Cantera Reaction object with the appropriate reaction class. From kinetics module, various models are imported, for example, Arrhenius, ArrheniusEP and cantera is also imported. Creating an empty list that will be filled with species later as *speciesList*
 
 The dictionary for reactants are created in the next line using *for* loop to iterate through the reactants and reactant name is assigned using recursive function and the reactants are added to dictionary by checking them whether they are already present in the dictionary or not using conditional statements.
 
