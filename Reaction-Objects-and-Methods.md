@@ -43,5 +43,26 @@ The same procedure is followed to create the products dictionary.
 
 
 
+##Types of kinetics
 
+* Arrhenius, 
+ - Cantera: ElementaryReaction
+* ArrheniusEP
+ - Arrhenius but with an Evans-Polanyi rate rule
+* MultiArrhenius
+ - Cantera: mulpiple ElementaryReaction types with `duplicate` attribute set True
+* PDepArrhenius
+ - Cantera: PlogReaction
+ - Chemkin: PLOG
+* MultiPDepArrhenius
+ - Cantera: mulpiple PlogReaction types with `duplicate` attribute set True
+* Chebyshev
+ - Cantera: ChebyshevReaction
+ - Chemkin: CHEB
+* ThirdBody
+ - Cantera: ThreeBodyReaction
+* Lindemann
+ - Cantera: FalloffReaction or ChemicallyActivatedReaction (though we always translate to FalloffReaction)
+* Troe
+ - Cantera: FalloffReaction or ChemicallyActivatedReaction (though we always translate to FalloffReaction)
     
