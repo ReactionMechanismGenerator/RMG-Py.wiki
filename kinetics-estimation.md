@@ -16,6 +16,7 @@ This one has three trees one for the backbone (~) between endgroups R1 and R2, o
 Groups are more general versions of molecules.  Unlike molecules groups permit extra types of nodes within the graph.  For example a node in a group could be any of R,R!H,C,Cs,Cd,Cdd,Ct,CS,CO or Cb all of which could represent a carbon atom, additionally different bond structure possibilities are allowed.  
 
 for example:  
+
 atom-number label GroupAtom unpaired-electrons bonds
 
      1       *1      R!H            u1         {2,T}
