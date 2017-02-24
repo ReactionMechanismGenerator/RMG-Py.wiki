@@ -13,7 +13,7 @@ Here are specific modules that discuss the inner workings of various parts of RM
 1. [[thermo estimation|thermo-estimation]]
 1. [[database structure|database-structure]]
 1. [[logging and output|logging-and-output]]
-1. [[cantherm|canterm]]
+1. [[cantherm|cantherm]]
 
 # What you'll find here
 
