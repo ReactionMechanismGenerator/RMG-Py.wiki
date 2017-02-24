@@ -2,9 +2,16 @@
 
 There are three options for logging in RMG. 'Quite', 'Verbose' and 'Debug'. 
 
+Default Option: 
+    Print information is same as log file.
+    Print input file, and then information about loading thermo libraries, transport libraries, and thermo group database,   transport database, kinetic families, frequencies group databases, Platts additivity group databse. Then print information about adding rate rules from training set in kinetic families
+Then terminal will print how RMG calculate the thermo data of specific species, from thermo library or group additivity. 
+Thermo library is always first choice, or RMG will print all possible resonace isomers and their thermo estimates when using group additiity.
+Then terminal will give summary of model enlargement, about new core species, new edge species, new edge reactions, and output infomration about estimating thermo and kinetics. Current model is saved to file. RMG then will conduct simulation of reactor systems and see if the termination rule is met. Above steps will be done and output repeately until final mechanism is generated. RMG will automatically add AR, He, Ne and N2 to core in the first model enlargement. And the RMG will begin the iterative calculation with species given in inupt.py, new species and reactions. Finally, terminal output information of final mechanism, about numbers of core species and reactions, as well as same infomration about edge species and reactions. Execution time and memory usage will also be output.  
+
 For 'Quite' option: Terminal will print nothing, so does RMG.log. But when there are some warnings and errors, terminal will print them, but will not output to RMG.log file.
 
-Default Option: Print input file, and then information about loading thermo libraries, transport libraries, and thermo group database, transport database, kinetic families, frequencies group databases, Platts additivity group databse
+
 For 'Verbose'
 
 
