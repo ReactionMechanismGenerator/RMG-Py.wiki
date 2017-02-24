@@ -5,7 +5,7 @@ With many and complex functions composing the RMG software, it is useful to grou
 1. ODE solving
 2. Reaction generation
 3. Synchronization
-4. Thermodynamic and kinetic determination
+4. Thermodynamic and kinetic evaluation
 
 RMG iteratively increases the size and complexity of the model, completing each of these tasks for each incremental increase in complexity. Also, it is important to understand that the nature of the model core and edge. At a high level the model core components are the species and reactions that are deemed to be important to the model and the edge components are the candidate species and reactions that have not been decided as important enough to include in the core yet.    
 
@@ -18,3 +18,9 @@ The ODE solving step is accomplished by the reactionsystem.simulate function whi
 Next consider the step of adding important species to the core. The importance of a species is determined by its flux, with the highest flux species judged to be the most important. After the simulation is complete the highest flux species (obj in the code) is outputted by the simulate function. If a pdep system is being explored then a separate function getMaximumLeakSpecies is used to determine the highest flux species.
 
 The species determined to be most important are then passed into the enlarge function found in RMG-Py/rmgpy/rmg/model.py. This enlarge function contains all the important tasks of reaction generation, synchronization, species thermodynamic determination and reaction kinetic determination. After these tasks are completed the loop is restarted and the new model is simulation. This process repeats until no species has a flux above a specified thresh-hold and the model is determined to be complete.  
+
+Another way to learn about how RMG generates models is to see how different functions are called. Below is shown a timing profile that includes the major functions (by cpu time usage) and how they call each other.
+
+![Timing Profile](https://github.com/rgillis8/RMG-Py/blob/pic_containing/2days_ng-1.jpg)
+
+Note that which functions are time intensive varies greatly on the nature of the job. However examining the above image gives a sense of the flow of the code in a "typical" job. The execute function at the top calls the simulate and enlarge functions as described above and the different tasks of the enlarge function and their key functions can be seen.
