@@ -7,13 +7,13 @@ The entire RMG project is broken down into a [database](https://github.com/React
 Here are specific modules that discuss the inner workings of various parts of RMG.
 
 1. [[RMG models and mechanism generation|RMG-Models-&-Mechanism-Generation]]
-1. [[reactions|Reaction-Objects-and-Methods]]
-1. [[kinetic estimation|kinetics-estimation]]
-1. [[molecules and species|molecules-and-species]]
-1. [[thermo estimation|thermo-estimation]]
-1. [[database structure|database-structure]]
-1. [[logging and output|logging-and-output]]
-1. [[cantherm|cantherm]]
+1. [[Reactions|Reaction-Objects-and-Methods]]
+1. [[Kinetic estimation|kinetics-estimation]]
+1. [[Molecules and species|molecules-and-species]]
+1. [[Thermo estimation|thermo-estimation]]
+1. [[Database structure|database-structure]]
+1. [[Logging and output|logging-and-output]]
+1. [[Cantherm|cantherm]]
 
 # What you'll find here
 
