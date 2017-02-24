@@ -7,15 +7,15 @@ What reactions are considered and what rate parameters are generated are governe
 ### Family structure:  
 Families are composed of a tree or a series of trees whose nodes are groups.  Each tree branches independent segments usually defining the reactants and reaction related sites although the independent segments can in practice be on any independent properties.  Every Group is connected to at most 1 parent group and any number of child groups.  All child groups must be 
 
-Example 1  X-H + Y. <=> Y-H + X.
+Example 1:  X-H + Y. <=> Y-H + X.
 This one has one tree for X-H and one tree for Y.
-Example 2  H-R2~R1. <=> .R2~R1-H
+Example 2:  H-R2~R1. <=> .R2~R1-H
 This one has three trees one for the backbone (~) between endgroups R1 and R2, one for R1 and one for R2.  The backbone in general is usually defined as all atoms between the endgroups not directly participating in the reaction.  
 
 ###Groups:  
 Groups are more general versions of molecules.  Unlike molecules groups permit extra types of nodes within the graph.  For example a node in a group could be any of R,R!H,C,Cs,Cd,Cdd,Ct,CS,CO or Cb all of which could represent a carbon atom, additionally different bond structure possibilities are allowed.  
 
-for example  
+for example:  
 atom-number label GroupAtom unpaired-electrons bonds
      1       *1      R!H            u1         {2,T}
      2       *4      Ct             u0         {1,T} {3,S}
