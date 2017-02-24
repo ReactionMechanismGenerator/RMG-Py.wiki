@@ -51,7 +51,7 @@ The same procedure is followed to create the products dictionary.
 
 
 
-##Types of kinetics
+###Types of kinetics
 
 * Arrhenius, 
  - Cantera: ElementaryReaction 
