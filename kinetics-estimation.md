@@ -8,9 +8,11 @@ What reactions are considered and what rate parameters are generated are governe
 Families are composed of a tree or a series of trees whose nodes are groups.  Each tree branches independent segments usually defining the reactants and reaction related sites although the independent segments can in practice be on any independent properties.  Every Group is connected to at most 1 parent group and any number of child groups.  All child groups must be 
 
 Example 1:  X-H + Y. <=> Y-H + X.
+
 This one has one tree for X-H and one tree for Y.
 
 Example 2:  H-R2~R1. <=> .R2~R1-H
+
 This one has three trees one for the backbone (~) between endgroups R1 and R2, one for R1 and one for R2.  The backbone in general is usually defined as all atoms between the endgroups not directly participating in the reaction.  
 
 ###Groups:  
@@ -41,8 +43,10 @@ When a given reaction is examined every tree in the family is descended.  At eac
 When the families are loaded first the the rate rules (associated with one group from each tree in the family) are loaded and placed at the corresponding locations in the tree.  Then training reactions are added by descending the trees and placing the rate data from each reaction at the associated combination node coordinates.  At this point averaging is done based on the distance from nodal coordinates.  This distance is defined as the sum of the distances between nodes for each tree.  
 
 For example:  
+
 [R3;doublebond_intra_pri_2H;radadd_intra_cddouble] is a distance of 1 away from   [Rn;doublebond_intra_pri_2H;radadd_intra_cddouble] because R3 is one node below Rn.  
 while 
+
 [R3;doublebond_intra_pri_2H;radadd_intra_cddouble] is a distance of 2 away from [R3;doublebond_intra_pri;radadd_intra]
 because doublebond_intra_pri is one away from doublebond_intra_pri_2H and radadd_intra is a distance of one away from radadd_intra_cddouble.  
 
