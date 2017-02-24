@@ -9,6 +9,7 @@ Families are composed of a tree or a series of trees whose nodes are groups.  Ea
 
 Example 1:  X-H + Y. <=> Y-H + X.
 This one has one tree for X-H and one tree for Y.
+
 Example 2:  H-R2~R1. <=> .R2~R1-H
 This one has three trees one for the backbone (~) between endgroups R1 and R2, one for R1 and one for R2.  The backbone in general is usually defined as all atoms between the endgroups not directly participating in the reaction.  
 
