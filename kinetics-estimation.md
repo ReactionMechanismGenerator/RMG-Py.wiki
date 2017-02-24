@@ -2,6 +2,9 @@
 
 What reactions are considered and what rate parameters are generated are governed by the libraries, seed mechanisms and families set in the input file.  First when RMG starts, all reactions from any seed mechanisms and the associated rate information are included and used within the model.  As RMG runs, whenever a new reaction is generated for a given family any available libraries are first searched for rate parameter data if rate data is found it is used, otherwise it estimates the rate using the families directly.  
 
+##Reverse Direction
+Rates in the reverse direction are calculated from the forward rate (as defined by the family) and the equilibrium constant (as calculated from thermodynamic parameters).  For purposes of this discussion we only consider the forward rate as the reverse is calculated based on the forward rate.  
+
 ## Family based rate estimation:
 
 ### Family structure:  
