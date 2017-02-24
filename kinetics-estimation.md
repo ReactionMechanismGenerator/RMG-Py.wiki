@@ -17,11 +17,17 @@ Groups are more general versions of molecules.  Unlike molecules groups permit e
 
 for example:  
 atom-number label GroupAtom unpaired-electrons bonds
+
      1       *1      R!H            u1         {2,T}
+
      2       *4      Ct             u0         {1,T} {3,S}
+
      3       *6   [Cd,Ct,Cb]        u0         {2,S} {4,[D,T,B]}
+
      4       *5   [Cd,Ct,Cb]        u0         {3,[D,T,B]} {5,S}
+
      5       *2 [Cd,Cdd,Ct,CO,N,CS] u0         {4,S} {6,[D,T]}
+
      6       *3 [Cd,Ct,Od,Sd,Cdd,N] u0         {5,[D,T]}
 
 This is a backbone group from Intra_R_Add_Endocyclic, the labels define the endgroups and the backbone structure (although in general not all atoms need or should be labeled).  Brackets enclose all possibilities for a given GroupAtom or bond.  R!H will match anything except a Hydrogen.  The GroupAtoms allow flexible definition of the atoms. It is important to note that there are usually more atoms and bonds in a molecule that matches a given group than in the group itself, any group or molecule that meets the requirements of the above structure will match the group. 
