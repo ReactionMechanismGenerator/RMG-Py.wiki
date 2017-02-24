@@ -8,6 +8,10 @@ Although colloquially we use molecules and species interchangeably, these terms 
 
 This distinction is important because many chemical compounds have resonance structures. Therefore, a molecule object is a graph that denotes the structure of a specific resonance isomer, while a specie incorporates all resonance structures found into one object. This prevents duplicate reactions from being generated for two molecule objects that are really the same chemical compound.
 
+For example consider propargyl shown below. There are two possible resonance isomers for propargyl.
+
+
+
 # RMG Representation
 
 # rdkit Representation
