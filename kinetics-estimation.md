@@ -55,7 +55,7 @@ because doublebond_intra_pri is one away from doublebond_intra_pri_2H and radadd
 
 In terms of these distances for each node in the tree the data present at the closest node with a rule or training reaction is placed at that node in the tree, if two or more nodes having original rate data are equal distances away the geometrical average of the data at these nodes is placed at that node.  In this way rate information is placed at every node in the tree.  When rate data is requested for a reaction from a given family it then descends all of the trees and takes the rate information present at its final nodal coordinates.  
 
-
+##Degeneracy
 
 
 * group/rate rules/libraries/ etc. (may already be in main documentation)    
