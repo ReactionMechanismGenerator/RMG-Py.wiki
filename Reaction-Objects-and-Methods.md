@@ -14,7 +14,7 @@ class 'reaction' contains:
 
 `products`   :class:`list`  The product species (as :class:`Species` objects)
 
- `kinetics': class:`KineticsModel` The kinetics model to use for the reaction
+`kinetics': class:`KineticsModel` The kinetics model to use for the reaction
 
 `reversible` ``bool`` ``True`` if the reaction is reversible, ``False`` if not
 
@@ -43,12 +43,13 @@ The __reduce__ function is a  helper function used when pickling an object.
 __toChemkin__ function takes three arguments *self* , *speciesList* , *kinetics* and returns the chemkin-formatted string for this reaction. If `kinetics` is set to True, the chemkin format kinetics will also be returned (requires the `speciesList` to figure out third body colliders).Otherwise, only the reaction string will be returned.
 
 ##toCantera
-The __tocantera__ function converts the RMG Reaction object to a Cantera Reaction object with the appropriate reaction class. From kinetics module, various models are imported, for example, Arrhenius, ArrheniusEP and cantera is also imported. Creating an empty list that will be filled with species later as *speciesList*
+1.The __tocantera__ function converts the RMG Reaction object to a Cantera Reaction object with the appropriate reaction class. From kinetics module, various models are imported, for example, Arrhenius, ArrheniusEP and cantera is also imported. Creating an empty list that will be filled with species later as *speciesList*
 
-The dictionary for reactants are created in the next line using *for* loop to iterate through the reactants and reactant name is assigned using recursive function and the reactants are added to dictionary by checking them whether they are already present in the dictionary or not using conditional statements.
+2.The dictionary for reactants are created in the next line using *for* loop to iterate through the reactants and reactant name is assigned using recursive function and the reactants are added to the dictionary by checking them whether they are already present in the dictionary or not using conditional statements.
 
-The same procedure is followed to create the products dictionary.
+3.The same procedure is followed to create the products dictionary.
 
+4.The kinetics models are set in the next setup according to their type. The types of kinetics and their representative kinetics models from cantera is listed below.
 
 
 ###Types of kinetics
