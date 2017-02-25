@@ -4,7 +4,7 @@ Although colloquially we use molecules and species interchangeably, these terms 
 
 **Molecule:** A molecule is a graph object that contains individual atoms at nodes and bonds as edges. 
 
-**Specie:** A specie is an object that contains a list of molecule objects that are all chemically the same. The object also contains a descriptive label for the specie, its thermo properties, transport data and molecular weight. 
+**Species:** A species is an object that contains a list of molecule objects that are all chemically the same. The object also contains a descriptive label for the specie, its thermo properties, transport data and molecular weight. 
 
 This distinction is important because many chemical compounds have resonance structures. Therefore, a molecule object is a graph that denotes the structure of a specific resonance isomer, while a specie incorporates all resonance structures found into one object. This prevents duplicate reactions from being generated for two molecule objects that are really the same chemical compound.
 
