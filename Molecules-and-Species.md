@@ -10,6 +10,8 @@ This distinction is important because many chemical compounds have resonance str
 
 For example consider propargyl shown below. There are two possible resonance isomers for propargyl.
 
+![](  https://github.com/amarkpayne/Mark_RMG_Files/C#C[CH2].svg)
+
 
 
 
