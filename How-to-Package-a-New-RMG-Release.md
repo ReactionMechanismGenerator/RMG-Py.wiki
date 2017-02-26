@@ -4,7 +4,6 @@ RMG-Py and RMG-database releases can be different versions, and a new database r
 
     RMG-Py vX.Y.Z  
 
-For the next major release (post parallelization), I recommend updating both RMG-Py and RMG-database to version number to 2.0.0. 
 
 ## Steps 
 
