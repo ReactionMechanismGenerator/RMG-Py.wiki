@@ -33,5 +33,4 @@ https://github.com/ReactionMechanismGenerator/RMG-Py/commit/643719b76c846031f64d
 5. Package all new anaconda binaries for the repos that have been released and upload them onto the http://anaconda.org/rmg channel.  
 5. Now update any relevant version numbers in the repo https://github.com/ReactionMechanismGenerator/ReactionMechanismGenerator.github.io, which generates the homepage http://reactionmechanismgenerator.github.io
 6. Update the version number on the Green Group website: http://cheme.scripts.mit.edu/green-group/rmg/
-6. Update any relevant version information in `RMG-tests` repo such as `RMG-tests/install.sh`  New models may also need to be generated and saved into this repo for the integration test comparisons to work correctly.  
 8. If the release had substantial updates, email this news to the relevant RMG userbase along with the release notes and links for how to install.  Reference older release emails for details.  (Key groups: sourceforge mailing list, rmg_dev@mit.edu, Green Group, Comocheng Group, any users who have been emailing us in recent history).
