@@ -7,7 +7,7 @@ You can learn more by reading the [documentation Makefile](https://github.com/Re
 
 This is the easiest method of modifying the code, though you won't be able to see how your changes look on the website.
 
-If you have github pushing permissions, you can easily edit [the documentation](https://github.com/ReactionMechanismGenerator/RMG-Py/tree/documentation/documentation/source/users) and commit it on the `documentation` branch from your web browser. When you are ready to publish, you can create a pull request to the master branch (which will be sent to the `gh-pages` branch for website update). This will provide availability of your contribution. 
+If you have github pushing permissions, you can easily edit [the documentation](https://github.com/ReactionMechanismGenerator/RMG-Py/tree/master/documentation/source/users) and commit it on the `documentation` branch from your web browser. When you are ready to publish, you can create a pull request to the master branch (which will be sent to the `gh-pages` branch for website update). This will provide availability of your contribution. 
 
 # Checking locally on changes
 
