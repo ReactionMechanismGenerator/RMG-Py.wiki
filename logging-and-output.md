@@ -35,30 +35,30 @@ Terminal will print nothing, so does RMG.log. But when there are some warnings a
 
 One vital benefit of RMG is the ability to visualize the molecules. RMG has the capability to draw various structures:
 
-* Species
+* Molecules
 * Reactions
 * Groups
 * Flux Diagrams
 
 Some of these drawing methods work quite differently. Here I describe how some of them function:
 
-### Molecules
+## Molecules
 
 Molecules, not Species, are actually drawn using the `_repr_png_`. Species also has a `_repr_png_` method which just calls the underlying molecule object. A separate class, `MoleculeDrawer` in `rmgpy/molecule/draw.py` actually draws and creates the png object. The method `draw` can output a drawing as png, csv, or other formats. It creates a copy of the object, modifies the bond structure and atom types, calls the `rmgpy.qm.molecule.Geometry` module to find a geometry from module rdkit to get the 2D geometry, and then draws the molecule with cairo. 
 
 Why molecules are drawn this way isn't completely clear. Orignally, we decided against using draw from RDKit or openbabel since they don't support radicals or some other rmg specific attributes. Major changes occured 5 years ago with rdkit being added for geometry 3 years ago (as of Feb 2017). Since then rdkit has been updated (and maybe openbabel). If we need to completely redo the drawing algrithm, we may consider switching to rdkit (and contributing if necessary).
 
-### Reactions
+## Reactions
 
 Reactions are drawn similar to molecules, using a class called `ReactionDrawer` in `rmgpy/molecule/draw.py`. This essentially just draws the molecule objects using `MoleculeDrawer` and then draws the reaction arrow and signs.
 
-### Groups
+## Groups
 
 In addition to drawing molecules, RMG also can represent groups, which are essentially a general structure that molecules are a more specific version of. These are draw in in a completely different way, which doesn't look as pretty or readable. It uses `pydot`	repository to draw the atoms as nodes and bonds as edges. It looks a little jankety, but works better than having no image.
 
 Implementing these into how we draw Molecules or utilizing using RDkit or openbabel might be a challenge since our form of group bonds is not completely standard.
 
-### Flux diagrams
+## Flux diagrams
 
 An algorithm exists for making flux diagram movies (`rmgpy/scripts/generateFluxDiagram.py`). This works by creating many images and then sticking them together into a movie file. This was created many years ago for a visual representation in a presentation, and was refactored about 1 year ago (as of February 2017). It still seems mostly useful for presentations. 
 
