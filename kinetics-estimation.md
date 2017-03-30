@@ -57,6 +57,8 @@ In terms of these distances for each node in the tree the data present at the cl
 
 ## Degeneracy
 
+________________________________________________
+Nodal Distances Update
 
 * group/rate rules/libraries/ etc. (may already be in main documentation)    
 * degeneracy
