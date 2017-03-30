@@ -19,7 +19,7 @@ While we were able to catch this and other cases in regression tests, in general
 
 If you are trying to improve rate estimations for particular families this provides an additional tool that unlike adding training reactions does not require additional data other than your knowledge of the chemistry you are dealing with.  While we have designed a full review process for this yet, we would be very interested in incorporating changes to these values that users have found to improve rate estimation.  
 
-## Assigning nodalDistance
+## Assigning Nodal Distance values
 
 nodalDistance attribute assignment follows a hierarchy: 
  
