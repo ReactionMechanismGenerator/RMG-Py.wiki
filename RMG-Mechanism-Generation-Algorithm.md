@@ -1,18 +1,18 @@
 Note:  this is valid after the Accelerator Tools updates
 
-##The RMG Mechanism Generation Algorithm
+## The RMG Mechanism Generation Algorithm
 
 The fundamental problem RMG seeks to solve is the approximate solution of the mass-action kinetics based ODE system containing all possible species and reactions from given conditions.  However, in most if not all cases there are an infinite number of possible species and reactions making it absolutely intractable directly.  
 
 RMG simplifies this problem by coupling changes in a finite reaction network to the solution of the ODE the network represents.  Starting from a given reaction network the ODE system is solved while checking specific criteria until they trigger. Once a criterion triggers either an adjustment is made to the reaction network, ODE solution is started again from t=0 (usually with new already recorded adjustments to the network) or the overall solution process is terminated.  The devil of the process lies in the details of what the criteria are and what adjustments are made to the reaction system.  
 
-##Overall Structure
+## Overall Structure
 
 We consider all species and reactions in the current simulated network to be in what we refer to as the “core” of the model.  Since there are an infinite number of potential species and reactions beyond the core of the model we only consider those we deem potentially important to the current core, which we refer to as belonging to the “edge” of the model.  Potentially important in RMG depends on your input parameters.  An edge species must be produced by a reaction between two core species, by turning on pruning and using filtering, however, additional constraints can be put on the edge to reduce its size and reduce memory usage.  
 
 There is an additional designation within the core referred to as the “surface”.  Species within the core that are not part of the surface can be referred to as being part of the “bulk core”.  While the species in the surface are not deemed important enough to be part of the bulk core the surface reactions they participate in are considered structurally important enough that they are needed to properly simulate the concentrations within the bulk core.  Since these surface species are not considered important edge reactions brought in by surface species have additional constraints that make it tougher for them to enter the core as described below.  
 
-##ODE Solution Criteria
+## ODE Solution Criteria
 
 Flux Criterion
 
@@ -36,7 +36,7 @@ Any edge reaction entering the surface must have either all products or all reac
 
 The purpose of this is to prevent the dynamics criterion from entering a feedback loop where it adds reactions to get core concentrations right and then adds more reactions to get the concentrations of the less important species brought in by those reactions right.  By adding this restriction we can use lower dynamic criterion tolerances without entering a feedback loop.  
 
-##Reaction System Adjustments
+## Reaction System Adjustments
 
 Adding species/reactions
 
@@ -54,7 +54,7 @@ Exploring Pdep Networks
 
 A pdep network is “explored” by adding to core the outside species the network has the greatest leak flux to.  Then all reactions with the new species as a unimolecular reactant or product and the associated species are added to the edge (subject to filtering and pruning).  
 
-##Edge Reducing processes
+## Edge Reducing processes
 
 Filtering
 
@@ -68,7 +68,7 @@ Thermodynamic Filtering
 
 The maxGibbsFreeEnergyPerRT property lets you set a maximum Gf/(RT) value, which if a given species is not above for any of the reactors in the run it is removed from the edge after the enlargement step.  
 
-##Additional Run Parameters
+## Additional Run Parameters
 
 maxNumSpecies
 
