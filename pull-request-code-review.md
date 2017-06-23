@@ -1,14 +1,18 @@
+# What are pull requests?
+
+* You have completed and tested some code changes
+* You are ready to add these changes to the master branch
+* You need someone to review your changes
+
 # Goals for pull requests / code review
 
-
 * Understand code
-* ensure good testing
-* keep code user/coder friendly
-
+* Ensure good testing
+* Keep code user/developer friendly
 
 # Things to put in pull requests
 
-* What has changed? (try 1 change per PR)
+* What has changed? Try to only have 1 major change per PR.
 * Motivation for change (issue numbers)
 * How should this change be tested?
 
