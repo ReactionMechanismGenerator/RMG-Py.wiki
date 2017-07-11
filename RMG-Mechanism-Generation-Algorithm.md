@@ -85,3 +85,7 @@ The time before which the dynamics criterion cannot be used to bring reactions i
 ignoreOverallFluxCriterion
 
 This Boolean causes RMG to use the given flux criterion only for determining if a PDepNetwork should be explored and not whether species should enter the model.  Lets you run pdep alongside the dynamics criterion without the flux criterion.  
+
+terminateAtMaxObjects
+
+This Boolean causes RMG simulations to always terminate once they have collected maxNumObjsPerIter objects.  If pruning is off this is automatically set to True regardless of the input file since it is always desirable.  
