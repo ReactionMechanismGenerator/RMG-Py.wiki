@@ -65,4 +65,4 @@ Note that the Makefile does not currently upload any LaTeXed PDFs, only the HTML
 
 When adding a page to the documentation, you need to manually reference it from the table of contents, or people will struggle finding it. For example, if you create a file `howToMakeANewFile.rst` in the documentation, you will want to add `howToMakeANewFile` to the `index.rst` file which is in the same directory. 
 
-If this is not done, people will be able to utilize all your hard work. 
+If this is not done, people will be unable to utilize all your hard work. 
