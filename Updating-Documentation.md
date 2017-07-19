@@ -35,7 +35,7 @@ If publishing for the first time from this repository, and you don't have `gh-pa
 ```
 git fetch official gh-pages
 git checkout -b gh-pages official/gh-pages
-git checkout -
+git rebase official/master
 ```
 
 Then set up for publishing by the command
@@ -55,9 +55,9 @@ Now you can publish, which can be done automatically with another make target:
 ```
 make publish
 ````
-(check out the Makefile to see what it's doing if you want to do it manually).
 It will ask for a commit message.
 If you wish to automate all this, eg. have a bot do it after every commit to the official master, then pass the environment variable `COMMITMESSAGE` so it doesn't wait for a response.
+If you obtain any errors, look at the Makefile for the commands and modify them to effectively push the documentation. For example, you may need to force push the changes after rebasing.
 
 Note that the Makefile does not currently upload any LaTeXed PDFs, only the HTML.
 
