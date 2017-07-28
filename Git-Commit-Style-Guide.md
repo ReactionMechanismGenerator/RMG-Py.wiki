@@ -22,5 +22,5 @@ When rendered in Github, [it](https://github.com/ReactionMechanismGenerator/RMG-
 - Rewrite git message after squash
 
 After certain git operations such as squash, git will auto-generate messages for you. Usually
-that is not ideal. Rewrite concise and updated message is always recommended.
+that is not ideal. Rewriting concise and updated message is always recommended.
 
