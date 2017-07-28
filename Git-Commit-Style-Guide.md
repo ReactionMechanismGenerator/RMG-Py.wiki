@@ -20,6 +20,7 @@ it could get printed so many times that it fills the CMD stack.
 When rendered in Github, [it](https://github.com/ReactionMechanismGenerator/RMG-Py/commit/f7f1fee7d05085b0dd2104a36e60ffef7788d792) looks nice because of good separation of title and body. 
 
 - Git message rewriting after squash
+
 After certain git operations such as squash, git will auto-generate messages for you. Usually
 that is not ideal. Rewrite concise and updated message is always recommended.
 
