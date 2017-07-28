@@ -19,6 +19,7 @@ The purpose of this wiki is to provide information relevant for developers not f
 ## Developer Guides
 - [[RMG code organization explanations|code-organization]]: Explanations on the structure of RMG
 - [[Programming Style Guide|Programming-Style-Guide]]: How to capitalizeYourVariableNames etc.
+- [[Git Commit Style Guide|Git-Commit-Style-Guide]]: How to write clean and pretty commit history. 
 - [[Setting up the RMG website|Setting-up-RMG-website]] as seen at http://rmg.mit.edu
 - [[How to Update the Documentation|Updating-Documentation]] available at http://reactionmechanismgenerator.github.io/RMG-Py/
 - [[How to Package New Releases|How-to-Package-a-New-RMG-Release]]
