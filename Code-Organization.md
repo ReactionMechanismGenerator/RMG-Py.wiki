@@ -1,6 +1,6 @@
 This page is meant to provide an overview of the major functioning of RMG and why it works that way. This should be a good reference to jumpstart developers' contributions to the project.
 
-The entire RMG project is broken down into a [database](https://github.com/ReactionMechanismGenerator/RMG-database) and [python code](https://github.com/ReactionMechanismGenerator/RMG-Py). These are in separate github repositories since additions of data often don't require code alterations and vise versa. This is not always the case. When using source code, it is best to have up to date versions of both as incompatibilities can arise. 
+The entire RMG project is broken down into a [database](https://github.com/ReactionMechanismGenerator/RMG-database) and [python code](https://github.com/ReactionMechanismGenerator/RMG-Py). These are in separate GitHub repositories since additions of data often don't require code alterations and vise versa. This is not always the case. When using source code, it is best to have up to date versions of both as incompatibilities can arise.
 
 # Specific Modules
 
@@ -27,7 +27,5 @@ Here are specific modules that discuss the inner workings of various parts of RM
 3. Why does it function this way
 	* any historical knowledge of the topic
 	* eg. if changed it would break X; lazy programming
-4. Should it change?
-	* write on board for afternoon discussion
-5. Code examples
+4. Code examples
 	* short examples if not in ipynb
