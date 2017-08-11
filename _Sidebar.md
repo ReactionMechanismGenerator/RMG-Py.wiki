@@ -1,7 +1,7 @@
 ### [[Home|Home]]
 
 ### RMG
-- [[Code Organization|code organization]]
+- [[Code Organization|Code Organization]]
 - [[Programming Style Guide|Programming Style Guide]]
 - [[Git Commit Style Guide|Git Commit Style Guide]]
 - [[Creating a New Release|How to Package a New RMG Release]]
