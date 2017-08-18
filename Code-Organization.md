@@ -9,7 +9,7 @@ Here are specific modules that discuss the inner workings of various parts of RM
 1. [[RMG models and mechanism generation|RMG-Models-&-Mechanism-Generation]]
 1. [[Reactions|Reaction-Objects-and-Methods]]
 1. [[Kinetic estimation|kinetics-estimation]]
-1. [[Molecules and species|molecules-and-species]]
+1. [[Representing Chemical Structures|representing-chemical-structures]]
 1. [[Thermo estimation|thermo-estimation]]
 1. [[Database structure|database-structure]]
 1. [[Logging and output|logging-and-output]]
