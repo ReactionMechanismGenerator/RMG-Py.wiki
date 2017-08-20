@@ -28,6 +28,8 @@ conda install sphinx
 
 To properly build the automatic portions of the API, docstrings must be included in cythonized modules. To do so, enable the `embedsignature` cython directive in [setup.py](https://github.com/ReactionMechanismGenerator/RMG-Py/blob/master/setup.py) and recompile RMG (`make; make clean`). This is an optional step if you're only inspecting sections in the user's guides with no plans to push.
 
+## check on local machine
+
 To make a local copy of the documentation to inspect it (everyone should be doing this regularly, to check that the documentation and docstrings that you write is going to be displayed correctly)
 ```
 cd RMG-Py
@@ -41,6 +43,8 @@ You can also `make latexpdf` to generate a huge PDF.
 Once you are satisfied with how everything looks, you may publish the HTML to the official website at http://reactionmechanismgenerator.github.io/RMG-Py.
 For this you will need proper priviliges at github.com (push access to ReactionMechanismGenerator/RMG-Py).
 
+## one-time setup for publishing online
+
 If publishing for the first time from this repository, and you have not setup the build directory to push to gh-pages, run the following from the documentation folder:
 ```
 make setup_github_pages
@@ -48,7 +52,11 @@ make setup_github_pages
 This will remove your `build/html` folder and replace it with a git repository with the gh-pages branch checked out.
 You only need to do this once; the following steps, however, you should do every time.
 
-First it's a good idea to do a clean build, to remove deprecated files which won't be deleted otherwise. The `clean` target sets aside the git repository information but wipes everything else.
+## publish online
+
+First it's a good idea to do a clean build, to remove deprecated files which won't be deleted otherwise. The `clean` target sets aside the git repository information but wipes everything else. Make sure you are compiling with cythonized docstrings, described at the top of this section.
+
+
 ```
 make clean
 make html
