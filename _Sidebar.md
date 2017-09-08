@@ -1,6 +1,7 @@
 ### [[Home|Home]]
 
 ### RMG
+- [[Contributor Guidelines|RMG Contributor Guidelines]]
 - [[Code Organization|Code Organization]]
 - [[Programming Style Guide|Programming Style Guide]]
 - [[Git Commit Style Guide|Git Commit Style Guide]]
