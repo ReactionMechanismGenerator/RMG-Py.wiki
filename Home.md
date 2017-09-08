@@ -17,6 +17,7 @@ The purpose of this wiki is to provide information relevant for developers not f
 - [RMG Study Group Presentations](http://cheme.scripts.mit.edu/green-group/rmg/): A collection of presentations on how to use RMG, Git, and other relevant topics
 
 ## Developer Guides
+- [[RMG Contributor Guidelines|RMG-Contributor-Guidelines]]: Process for contributing to RMG
 - [[RMG code organization explanations|code-organization]]: Explanations on the structure of RMG
 - [[Programming Style Guide|Programming-Style-Guide]]: How to capitalizeYourVariableNames etc.
 - [[Git Commit Style Guide|Git-Commit-Style-Guide]]: How to write clean and pretty commit history. 
@@ -24,7 +25,6 @@ The purpose of this wiki is to provide information relevant for developers not f
 - [[How to Update the Documentation|Updating-Documentation]] available at http://reactionmechanismgenerator.github.io/RMG-Py/
 - [[How to Package New Releases|How-to-Package-a-New-RMG-Release]]
 - [[Simultaneous Update of RMG-Py and RMG-database|Simultaneous-Update-of-RMG-Py-and-RMG-Database]]
-- [[Guidelines for pull requests and code review|pull-request-code-review]]
 
 ### Anaconda
 - [[Using and creating Anaconda environments|Using-and-Creating-Anaconda-Environments]]
