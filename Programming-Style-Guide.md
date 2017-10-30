@@ -6,10 +6,14 @@ Particular items to keep in mind:
     * The `rmgpy` package contains all of the functionality of RMG
     * Unit tests associated with a particular module should be located in `moduleTest.py`
     * Place all custom exceptions in `rmgpy/exceptions.py`
-* Naming conventions (differs slightly from PEP 8):
-    * module names are in lowercase
+* Naming conventions:
+    * RMG now officially follows PEP 8 naming conventions
+    * New code should comply with these guidelines, and old code can be converted as convenient
+    * module names are in lowercase, and preferably one word long
     * Class and Exception names start with capital letters (e.g., CamelCase)
-    * all instances of Classes are mixed-case and begin with lower-case letters (e.g., camelCase)
+    * functions and methods are lower case with underscores (e.g., lowercase_with_underscores)
+    * instances and variables are lower case with underscores (e.g., lowercase_with_underscores)
+    * constants are upper case with underscores (e.g., CAPS_WITH_UNDERSCORES)
 * Spacing:
     * Indents with 4 spaces rather than tabs
     * See [whitespace guidelines](https://www.python.org/dev/peps/pep-0008/#whitespace-in-expressions-and-statements) for when to include spaces
