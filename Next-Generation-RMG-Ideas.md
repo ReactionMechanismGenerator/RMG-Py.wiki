@@ -23,6 +23,22 @@ Robust metadata storage would be a key feature of the new format, which is extre
 
 ## Database organization
 
+### thermo
+
+### transport
+
+### frequency estimation
+
+### kinetics
+
+Kinetics is currently estimated by using rate rules, and by converting training reactions into rate rules. Ideally, we would want to be able to change how the estimation is conducted without losing the kinetics data. This would mean storing the kinetics data in a format which is semi-separate from the estimation technique, but can be used to derive the estimation parameters. Rate rules store specific groups which must exist in the current tree structure, which prevents switching to better estimation methods since the data is tied to the method. Training reactions are better, but involve labeling specific atoms based on the reaction recipe (which may also change). 
+
+## Model enlargement
+
+Ideally, different methods to enlarge models should be modular in design. For example, a change to how a flux-based algorithm is conducted should not cause an error if the user wants to use a different generation method (like obtaining all first and second generation products). This would require a well-thought out inheritance structure for model growth. 
+
+Currently there is one class for model enlargement, one class for solver, and these are closely tied in with the main algorithm in the RMG object. 
+
 ## Reaction generation
 
 ## Thermo estimation
