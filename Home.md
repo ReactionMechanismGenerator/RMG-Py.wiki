@@ -17,6 +17,7 @@ The purpose of this wiki is to provide information relevant for developers not f
 - [RMG Study Group Presentations](http://cheme.scripts.mit.edu/green-group/rmg/): A collection of presentations on how to use RMG, Git, and other relevant topics
 
 ## Developer Guides
+- [[Next Generation RMG Ideas|Next-Generation-RMG-Ideas]]: Describe how RMG can be structured better in the future.
 - [[RMG Contributor Guidelines|RMG-Contributor-Guidelines]]: Process for contributing to RMG
 - [[RMG code organization explanations|code-organization]]: Explanations on the structure of RMG
 - [[Programming Style Guide|Programming-Style-Guide]]: How to capitalizeYourVariableNames etc.
