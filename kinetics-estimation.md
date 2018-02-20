@@ -64,3 +64,10 @@ In terms of these distances for each node in the tree the data present at the cl
 * degeneracy
 * database usage
 * small code to generate reactions
+
+## Reaction comments
+Reaction comments are saved by RMG to the `chem_annotated.inp` Chemkin input file. These comments contain information about the source of the reaction rate and are read by RMG when loading the Chemkin file. These comments are compiled from many different locations in the code.
+
+1. Comments attached to the kinetics attribute of the entry used are included first. These can occur if there is a comment hard-coded in the kinetics database, or if the rate rule was derived from a training reaction, in which case `From Training reaction # for rate rule ##` is automatically added by `KineticsFamily.addKineticsRulesFromTraining`.
+2. Comments describing the match are appended by `KineticsRules.estimateKinetics`. This is where things like `Exact match` or `Estimated using template` come from. There is some additional processing of the comment in `CERM.generateKinetics` depending on the verbosity specification.
+3. In `chemkin.writeKineticsEntry`, the final parts of the comment are appended, describing the reaction type, i.e. `Template reaction`, `Library reaction`, or `PDep reaction`. Some additional information may also be added, before appending the full kinetics comments (from the above steps) as is (adding line breaks as needed).
