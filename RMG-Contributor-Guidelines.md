@@ -64,3 +64,20 @@ Aside from the mandatory requirements, there are a number of other guidelines to
 - Pull requests may be merged by anyone who has push access to the master branch, aside from the Author.
 - The pull request branch should be rebased on top of the master branch before merging to ensure a clean history. If the branch is not up to date, the Author should rebase it.
 - “Merge pull request” option is the preferred way to merge pull requests. “Rebase and merge” option is acceptable if the pull request only contains one (1) commit. “Squash and merge” is never allowed.
+
+# Deprecation
+
+Having lots of unused and potentially broken code leads to difficulty developing and using the software. In addition, removing parts of the code which other people depend upon can be detrimental to development and usage as well. A good deprecation procedure can help find a happy optimum. 
+
+If you find code which you think is no longer working, you can create an issue about it, using the tag "Type: deprecation" and/or you can add a deprecation warning to the function or method. A good deprecation warning describes the functionality being deprecated and the next release of RMG which the method/functionality might be removed in.
+
+```
+warnings.warn("The option saveRestartPeriod is no longer supported"\
+            " and may be removed in version 2.3.", DeprecationWarning)
+```
+
+Remember to import the `warnings` package in the file you are adding the warning to.
+
+This deprecation warning serves as a reminder for people who use this method to mention, on GitHub, that they are potentially deprecating an important functionality for you, which can be the start of a conversation to find the optimum way to improve the code, which could involve refactoring the code, still deprecating the code, or leaving the code as is.
+
+If no one raises issue with the change after 6 months, someone can make a pull request removing the method/functionality.
