@@ -72,8 +72,8 @@ Having lots of unused and potentially broken code leads to difficulty developing
 If you find code which you think is no longer working, you can create an issue about it, using the tag "Type: deprecation" and/or you can add a deprecation warning to the function or method. A good deprecation warning describes the functionality being deprecated and the next release of RMG which the method/functionality might be removed in.
 
 ```
-warnings.warn("The option saveRestartPeriod is no longer supported"\
-            " and may be removed in version 2.3.", DeprecationWarning)
+warnings.warn("The option saveRestartPeriod is no longer supported "
+              "and may be removed in version 2.3.", DeprecationWarning)
 ```
 
 Remember to import the `warnings` package in the file you are adding the warning to.
