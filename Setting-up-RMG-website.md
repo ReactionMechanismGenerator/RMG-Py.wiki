@@ -9,12 +9,16 @@ cd RMG-website
 conda env update -f environment.yml
 ```
 
-You may need to update django to 1.8.5 manually because we only have 1.8.4 on the anaconda channel:
+You may need to update django to 1.11:
 
 ```
-pip install django==1.8.5
+pip install django==1.11
 ```
+or 
 
+```
+conda install django=1.11
+```
 In order to get the web server running, you must first create a `secretsettings.py` file. This file is intended to hold settings that are specific to a particular installation. An example file is provided in `rmgweb/secretsettings.py.example`. Make a copy of that file named `secretsettings.py`.
 
 Django uses a secret key for cryptographic signing, which is set in `secretsettings.py`. A dummy key is provided in the example file, which will work for basic use. For production environments, it is strongly recommended to generate a custom key. Instructions to generate a key using Python are provided in the example file, or you can use an online tool.
