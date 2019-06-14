@@ -10,7 +10,7 @@ We have incorporated some elements of Git Flow into our workflow. There are now 
 ## Release Creation
 1. When RMG-Py and/or RMG-database are ready for a new release, first create release branches off of `master`, i.e. vX.Y.Z. Development can continue on the `master` branches after the release branch has been created.
 2. Update all version numbers first, because a lot of the other files and functions queries these version numbers.
-    - For RMG-Py: `RMG-Py/rmgpy/version.py`, RMG-database version requirement in `RMG-Py/meta.yaml` if necessary
+    - For RMG-Py: `RMG-Py/rmgpy/version.py`, RMG-database version requirement in `RMG-Py/.conda/meta.yaml` if necessary
     - For RMG-database: `RMG-database/setup.py` 
     - For PyDQED: `PyDQED/setup.py`, `PyDQED/pydqed.pyx`   
     - For PyDAS: `PyDAS/pydas/version.py` 
