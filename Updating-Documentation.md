@@ -14,7 +14,7 @@ Once you've updated the appropriate source files, you then use various `make` ta
 
 # Automatic documentation builds
 
-The live version of the documentation (at reactionmechanismgenerator.github.io/RMG-Py, source on the `gh-pages` branch) is now automatically updated upon pushes to the `master` branch of RMG-Py. The automatic updating is done via Travis CI and is configured via the `.travis.yml` file in RMG-Py.
+The live version of the documentation (at http://reactionmechanismgenerator.github.io/RMG-Py/, source on the `gh-pages` branch) is now automatically updated upon pushes to the `master` branch of RMG-Py. The automatic updating is done via Travis CI and is configured via the `.travis.yml` file in RMG-Py.
 
 # Changing documentation from github.com
 
