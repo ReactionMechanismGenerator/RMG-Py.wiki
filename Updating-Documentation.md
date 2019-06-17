@@ -12,11 +12,15 @@ Most of the documentation is hand-written, although a substantial portion of the
 
 Once you've updated the appropriate source files, you then use various `make` targets starting in the `documentation` folder to create and upload the documentation. You can learn more by reading the [documentation Makefile](https://github.com/ReactionMechanismGenerator/RMG-Py/blob/master/documentation/Makefile). This is mostly like the standard Sphinx makefile, but with some additional targets `setup_github_pages`, `publish`, and `clean`, for easily or automatically uploading the results.
 
+# Automatic documentation builds
+
+The live version of the documentation (at reactionmechanismgenerator.github.io/RMG-Py, source on the `gh-pages` branch) is now automatically updated upon pushes to the `master` branch of RMG-Py. The automatic updating is done via Travis CI and is configured via the `.travis.yml` file in RMG-Py.
+
 # Changing documentation from github.com
 
 This is the easiest method of modifying the code, though you won't be able to see how your changes look on the website.
 
-If you have GitHub pushing permissions, you can easily edit [the documentation](https://github.com/ReactionMechanismGenerator/RMG-Py/tree/master/documentation/source/users) and commit it on the `documentation` branch from your web browser. When you are ready to publish, you can create a pull request to the master branch. Once the pull request is merged, then the documentation will need to be rebuilt and pushed to the gh-pages branch.
+If you have GitHub pushing permissions, you can easily edit [the documentation](https://github.com/ReactionMechanismGenerator/RMG-Py/tree/master/documentation/source/users) from your web browser. You should then commit the changes to a new branch (name of your choosing). When you are ready to publish, you can create a pull request to the master branch. Once the pull request is merged, then the documentation will automatically be updated and pushed to the `gh-pages` branch.
 
 # Building and pushing documentation
 
@@ -41,7 +45,7 @@ then it should tell you (after some warnings) `Build finished. The HTML pages ar
 You can also `make latexpdf` to generate a huge PDF.
 
 Once you are satisfied with how everything looks, you may publish the HTML to the official website at http://reactionmechanismgenerator.github.io/RMG-Py.
-For this you will need proper priviliges at github.com (push access to ReactionMechanismGenerator/RMG-Py).
+For this you will need proper privileges at github.com (push access to ReactionMechanismGenerator/RMG-Py).
 
 ## one-time setup for publishing online
 
