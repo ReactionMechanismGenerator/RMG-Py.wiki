@@ -5,7 +5,7 @@ RMG is held in two different repositories: RMG-Py for code and RMG-database for 
     * In `.travis.yml`, replace  
 `git clone https://github.com/ReactionMechanismGenerator/RMG-Py.git`  
 with  
-`git clone -b <database_branch_name> https://github.com/ReactionMechanismGenerator/RMG-Py.git`
+`git clone -b <database_branch_name> https://github.com/ReactionMechanismGenerator/RMG-database.git`
 
     * In `deploy.sh`, replace  
 `git commit --allow-empty -m rmgpy-$REV`  
