@@ -68,3 +68,11 @@ Potential implementation:
 ## Parallelization
 
 Currently RMG has a parallelization function, but it actually slows down the process. This is due most likely to transferring memory between CPUs. Getting rid of parallization or implementing it in a way that shares memory without transmitting the memory ('global memory') are options to improve this method. 
+
+## Class restructuring
+
+This is where we discuss potential caveats in how each class structure could lead to issues, and ways to improve them.
+
+### Conformer.pyx
+
+This class has attributes `number` and `mass`, which are arrays and just a scalar multiple of each other. Storing these two separately might cause unexpected issues when updated one of them, but having the other be an older version.
