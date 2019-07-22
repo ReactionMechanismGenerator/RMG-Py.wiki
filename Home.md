@@ -18,6 +18,7 @@ The purpose of this wiki is to provide information relevant for developers not f
 
 ## Developer Guides
 - [[Next Generation RMG Ideas|Next-Generation-RMG-Ideas]]: Describe how RMG can be structured better in the future.
+- [[Troubleshooting Guide|Troubleshooting-guide]]: Try these commands if you run into an issue.
 - [[RMG Contributor Guidelines|RMG-Contributor-Guidelines]]: Process for contributing to RMG
 - [[RMG code organization explanations|code-organization]]: Explanations on the structure of RMG
 - [[Programming Style Guide|Programming-Style-Guide]]: How to capitalizeYourVariableNames etc.
