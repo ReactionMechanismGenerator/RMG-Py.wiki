@@ -1,24 +1,24 @@
 * all types of reaction object classes and functions
-* how kinetics are stored (eg. differences Arrhenius and ArrheniusEP)
+* how kinetics are stored (e.g. differences Arrhenius and ArrheniusEP)
 
 
 # Script `reaction.py` from RMG-Py/reaction.py
    In RMG Py, a chemical reaction is represented in memory as a: 
-class:`Reaction` object. This module also provides the: class:`ReactionModel` class for representing a set of chemical reactions and the species involved.
+class:`Reaction` object. This module also provides the: class: `ReactionModel` class for representing a set of chemical reactions and the species involved.
    
 class `Reaction` contains:
 
-`index` :class:`int` A unique nonnegative integer index
+`index`: class: `int` A unique nonnegative integer index
 
-`label`   ``str` `A descriptive string label
+`label`: class: `str` A descriptive string label
 
-`reactants`  :class:`list` The reactant species (as :class:`Species` objects)
+`reactants`: class:`list` The reactant species (as :class:`Species` objects)
 
-`products`   :class:`list`  The product species (as :class:`Species` objects)
+`products`: class: `list` The product species (as :class:`Species` objects)
 
-`kinetics': class:`KineticsModel` The kinetics model to use for the reaction
+`kinetics': class: `KineticsModel` The kinetics model to use for the reaction
 
-`reversible` ``bool`` ``True`` if the reaction is reversible, ``False`` if not
+`reversible`: ``bool`` ``True`` if the reaction is reversible, ``False`` if not
 
 `transitionState` :class:`TransitionState` The transition state
 
