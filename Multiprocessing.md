@@ -10,4 +10,4 @@ In python 3.4 new forking contexts 'spawn' and 'forkserver' are available. T
 # Use
 Multiprocessing is employed from the command line using the -n command and the maximum number of processes the user wants to use, here 4. The default is 1 process, only an integer value smaller than the number of available cpu is allowed. 
 
-_python rmg input.py -n 4_
+_python rmg -n 4 input.py_
