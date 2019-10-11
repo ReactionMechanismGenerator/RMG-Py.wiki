@@ -6,7 +6,7 @@
    In RMG Py, a chemical reaction is represented in memory as a: 
 class:`Reaction`object. This module also provides the: class:`ReactionModel` class for representing a set of chemical reactions and the species involved.
    
-class 'reaction' contains:
+class `Reaction` contains:
 
 `index` :class:`int` A unique nonnegative integer index
 
