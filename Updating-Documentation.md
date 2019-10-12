@@ -3,8 +3,8 @@
 The RMG Documentation is built using [Sphinx](http://www.sphinx-doc.org) and is hosted on GitHub, completely independent of the main RMG website. This page provides information on updating the documentation and deploying those updates by pushing to the gh-pages branch of RMG-Py.
 
 The documentation source consists of a few main sections, all located in the documentation folder in the main RMG-Py directory:
-* users/rmg - RMG user's guide
-* users/cantherm - Cantherm user's guide
+* source/users/rmg - RMG user's guide
+* source/users/arkane - Arkane user's guide
 * theory - Theory guide
 * reference - API reference
 
