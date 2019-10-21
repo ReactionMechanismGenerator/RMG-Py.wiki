@@ -8,7 +8,7 @@ The general process and responsibilities for submitting contributions are summar
 
 Step | Task | Person Responsible
 ---- | ---- | ------------------
-0 | Propose changes and get approval (for big changes) | Author
+0 | Open an issue to propose changes and get approval (for big changes) | Author
 1 | Implement and test desired changes locally | Author
 2 | Make pull request when ready | Author
 3 | Request reviewer | Author
@@ -35,7 +35,8 @@ The pull request should not reduce code coverage by unit tests, which is checked
 Aside from the mandatory requirements, there are a number of other guidelines to ensure that the pull request process proceeds smoothly.
 
 ### Before making a pull request:
-- For big changes/features, the Author should first propose the changes before proceeding, either at an RMG meeting or online (GitHub, Gitter, Slack, email), and get approval from the committee of project owners that the implementation approach is beneficial for RMG and compatible with code organization design.
+- Open an issue to propose the feature. This creates a centralized place for discussion that everyone can see, and provides documentation for the future.
+- For big changes/features, the Author should seek approval from the rest of the development team before proceeding, either at an RMG meeting or online (GitHub, Gitter, Slack, email), and get approval from the committee of project owners that the implementation approach is beneficial for RMG and compatible with code organization design.
 - The Author should make sure that the changes are sufficiently polished and tested before making the pull request. The effect of the changes on computation time should also be evaluated to avoid unexpected or unnecessary performance reduction.
 
 ### Preparing a pull request:
