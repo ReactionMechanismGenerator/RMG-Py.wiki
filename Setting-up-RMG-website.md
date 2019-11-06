@@ -9,15 +9,15 @@ cd RMG-website
 conda env update -f environment.yml
 ```
 
-You may need to update django to 1.11:
+You may need to update django to 2.2:
 
 ```
-pip install django==1.11
+pip install django==2.2
 ```
 or 
 
 ```
-conda install django=1.11
+conda install django=2.2
 ```
 In order to get the web server running, you must first create a `secretsettings.py` file. This file is intended to hold settings that are specific to a particular installation. An example file is provided in `rmgweb/secretsettings.py.example`. Make a copy of that file named `secretsettings.py`.
 
