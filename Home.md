@@ -13,8 +13,9 @@ The purpose of this wiki is to provide information relevant for developers not f
 
 ## User Guides
 
+- [[Transitioning from RMG 2 to RMG 3|Transitioning from RMG 2 to RMG 3]]: Transition guide for updating from RMG 2 to RMG 3
 - The main [rmg user guide](http://reactionmechanismgenerator.github.io/RMG-Py/) should contain information for how users should use software. If you have github pushing permissions, you can easily edit the documentation and commit it on the `documentation` branch from your web browser in [this directory](https://github.com/ReactionMechanismGenerator/RMG-Py/tree/documentation/documentation/source/users). You then can create a pull request to the master branch. This will provide better availability of your contribution.
-- [RMG Study Group Presentations](http://cheme.scripts.mit.edu/green-group/rmg/): A collection of presentations on how to use RMG, Git, and other relevant topics
+- [RMG Resources](https://rmg.mit.edu/resources): A collection of resources on how to use RMG, Git, and other relevant topics, including past RMG study group presentations and RMG workshop recordings.
 
 ## Developer Guides
 - [[Next Generation RMG Ideas|Next-Generation-RMG-Ideas]]: Describe how RMG can be structured better in the future.
