@@ -6,7 +6,7 @@ If you are using the binary installation with Anaconda, you will need to create 
 
 You can create a new environment using the following command:
 ```
-conda create -c defaults -c rmg -c rdkit -c cantera -c pytorch -c conda-forge --name rmg_env rmg rmgdatabase
+conda create -c defaults -c rmg -c rdkit -c cantera -c pytorch -c conda-forge --name rmg_env rmg rmgdatabase python=3.7
 ```
 
 Each `-c` flag indicates a conda channel to source packages from. You can change the `--name` argument if you would like to create a separate environment from an existing RMG 2 environment, e.g. `--name rmg_py3`.
