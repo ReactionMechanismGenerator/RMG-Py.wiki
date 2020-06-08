@@ -8,10 +8,29 @@ with
 `git clone -b <database_branch_name> https://github.com/ReactionMechanismGenerator/RMG-database.git`
 
     * In `deploy.sh`, replace  
+`RMGTESTSBRANCH=rmgpy-$DEPLOY_BRANCH` 
+with
+`RMGTESTSBRANCH=rmgpydb-$DEPLOY_BRANCH`
+and 
 `git commit --allow-empty -m rmgpy-$REV`  
 with  
 `DB_DEPLOY_BRANCH="<database_branch_name>"`  
 `git commit --allow-empty -m rmgpydb-$REV-${DB_DEPLOY_BRANCH}`
+
+1. Add a commit to RMG-database modifying the Travis build: 
+    * In `.travis.yml`, replace  
+`git clone https://github.com/ReactionMechanismGenerator/RMG-Py.git`  
+with  
+`git clone -b <rmgpy_branch_name> https://github.com/ReactionMechanismGenerator/RMG-Py.git`
+
+    * In `deploy.sh`, replace  
+`RMGTESTSBRANCH=rmgpy-$DEPLOY_BRANCH` 
+with
+`RMGTESTSBRANCH=rmgpydb-$DEPLOY_BRANCH`
+and replace
+`git commit --allow-empty -m rmgdb-$REV`
+with
+`git commit --allow-empty -m rmgpydb-$REV-${DEPLOY_BRANCH}`
 
 1. Check that both Travis builds now pass.
 1. When merging, the code reviewer should remove the temporary commit
