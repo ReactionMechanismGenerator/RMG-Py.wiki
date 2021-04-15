@@ -12,7 +12,7 @@ In order to get the webserver running, you must first create a `secretsettings.p
 
 Django uses a secret key for cryptographic signing, which is set in `secretsettings.py`. A dummy key is provided in the example file, which will work for basic use. For production environments, it is strongly recommended to generate a custom key. Instructions to generate a key using Python are provided in the example file, or you can use an online tool.
 
-You may also need to add `'127.0.0.1'` to `ALLOWED_HOSTS` in `secretsettings.py` to run RMG-website locally.
+You also need to add `'127.0.0.1'` to `ALLOWED_HOSTS` in `secretsettings.py` to run RMG-website locally.
 
 If running the website for the first time, enter the commands
 ```
