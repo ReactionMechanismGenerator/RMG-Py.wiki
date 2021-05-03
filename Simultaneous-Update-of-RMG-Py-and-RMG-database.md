@@ -5,7 +5,7 @@ RMG is held in two different repositories: RMG-Py for code and RMG-database for 
    In `.github/workflows/CI.yml`, replace  `RMG_DB_BRANCH: master`  with  `RMG_DB_BRANCH: your_db_branch_name`  
 
 1. Add a commit to RMG-database modifying the Github Actions workflow: 
-   In `.github/workflows/CI.yml`, replace  `RMG_PY_BRANCH: master`  with  `RMG_DB_BRANCH: your_rmg_branch_name`  
+   In `.github/workflows/CI.yml`, replace  `RMG_PY_BRANCH: master`  with  `RMG_PY_BRANCH: your_rmg_branch_name`  
 
 1. Check that both builds now pass, and check the RMG-tests results too.
 1. When merging, the code reviewer should remove the temporary commit
