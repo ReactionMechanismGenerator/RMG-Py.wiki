@@ -1,6 +1,6 @@
 RMG is held in two different repositories: RMG-Py for code and RMG-database for the database. Sometimes an update of one requires a change in the other. The automated builds, which ensures pull requests don't break functionality, prevent any update that breaks the code. These simultaneous updates can prevent the automated build from passing, and then the pull requests can't be merged. One way to overcome this problem:
 
-1. Make pull requests in both RMG-Py and RMG-database repositories.
+1. Make pull requests in both RMG-Py and RMG-database repositories, _avoiding hyphens in your branch names_.
 1. Add a commit to RMG-Py modifying the Github Actions workflow: 
    In `.github/workflows/CI.yml`, replace  `RMG_DB_BRANCH: master`  with  `RMG_DB_BRANCH: your_db_branch_name`  
 
