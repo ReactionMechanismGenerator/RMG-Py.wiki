@@ -2,10 +2,11 @@ You should have `RMG-Py` already installed.
 
 Clone the `RMG-website` repo into your local folder.  
 
-The following command will update your `rmg_env` environment with the necessary packages for RMG-website
+The following command will update your `rmg_env` environment and install the necessary packages for RMG-website
 ```
 cd RMG-website
 conda env update -f environment.yml
+pip install git+https://github.com/bp-kelley/descriptastorus
 ```
 
 In order to get the webserver running, you must first create a `secretsettings.py` file. This file is intended to hold settings that are specific to a particular installation. An example file is provided in `rmgweb/secretsettings.py.example`. Make a copy of that file named `secretsettings.py`.
