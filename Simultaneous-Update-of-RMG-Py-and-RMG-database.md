@@ -10,5 +10,5 @@ RMG is held in two different repositories: RMG-Py for code and RMG-database for 
 1. Check that both builds now pass, and check the RMG-tests results too.
 1. When merging, the code reviewer should remove the temporary commit
     * If it is the last commit, use `git reset --hard HEAD~`.
-    * It it is not the last commit, use `git rebase -i master`, then remove the line containing the temporary commit. You can also rebase on the commit prior to the temporary commit if desired.
+    * It it is not the last commit, use `git rebase -i main`, then remove the line containing the temporary commit. You can also rebase on the commit prior to the temporary commit if desired.
 
