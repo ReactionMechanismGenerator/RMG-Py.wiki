@@ -21,7 +21,33 @@ The primary benefit of this workflow is that hotfixes to released versions are p
     - For PyDQED: `PyDQED/setup.py`, `PyDQED/pydqed.pyx`   
     - For PyDAS: `PyDAS/pydas/version.py` 
 3. Create new release notes in the documentation for the version: `RMG-Py/documentation/source/users/rmg/releaseNotes.rst`
-4. Make sure main copyright stamps to reflect year change if necessary in `RMG-Py/LICENSE.txt`. If an updated is needed, make the change in the LICENSE.txt file and then run `RMG-Py/utilities.py update-headers`. Make sure to review the changes in case there are any files which were processed incorrectly.
+4. Make sure main copyright stamps to reflect year change if necessary in `RMG-Py/LICENSE.txt`. If an updated is needed, make the change in the LICENSE.txt file and then run `RMG-Py/utilities.py update-headers`. Make sure to review the changes in case there are any files which were processed incorrectly. Here's a script to help look for any files that changed more than just the one line:
+```
+#!/bin/bash
+# You need to create a reference.txt file that contains an example git diff
+# with just the one line changed. This can be done with:
+#    git diff example_file.txt
+#    tail -n 8 example_file.txt > reference.txt
+#
+# And also a file with the list of changed files:
+#    git diff --name-only > files_changed.txt
+
+my_file="files_changed.txt"
+lines=$(cat $my_file)
+
+for line in $lines
+do
+    git diff $line > file_diff.txt
+    tail -n 8 file_diff.txt > file_diff_trimmed.txt
+    result=$(diff file_diff_trimmed.txt reference.txt)
+    rm file_diff.txt
+    rm file_diff_trimmed.txt
+    if [ ! -z "$result" ]
+        then echo $line
+    fi
+done
+```
+
 5. Compile new PDF documentation from source for the release by going into documentation folder and using the command `make latexpdf`. If you have difficulty doing that you can alternatively run `make latex` to generate the latex files and run the latex using Overleaf or another software. Replace the previous documentation pdfs in the `RMG-Py/documentation` folder.  Create a commit that states that PDF documentation for release X.Y.Z has been updated. (Note that RMG-Py, PyDAS, and PyDQED repos all have documentation.  RMG-database does not.)
 6. Check that everything works correctly. Unit tests are automatically run by Travis. RMG-tests is also automatically triggered. Confirm that both pass without issues by pushing the release branch to GitHub. You may want to test that the Anaconda binary for the repo compiles correctly at this point in time and that the packages run properly on a clean anaconda environment.
 
