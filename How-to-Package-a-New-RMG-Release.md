@@ -9,12 +9,12 @@ Release numbering should be updated based on how much the code has shifted.  We 
 very loosely following the concept of semantic versioning, e.g. Z updates should contain bugfixes, Y updates should contain feature level changes, and X updates should contain backward-incompatible changes.
 
 ## Git Workflow
-We have incorporated some elements of Git Flow into our workflow. There are now separate `stable` and `master` branches. Releases are tagged on the `stable` branch, which is only updated for releases. The `master` branch is essentially the develop branch and contains all ongoing work. Releases should start as a new branch created off of `master`, upon which release related changes are made, such as updating the version number and documentation. The release branch should then be merged into the `stable` branch, creating the release. The `stable` branch should then be merged back into `master` to ensure that changes associated with the release are incorporated, and that the version tag is also visible on `master`.
+We have incorporated some elements of Git Flow into our workflow. There are now separate `stable` and `main` branches. Releases are tagged on the `stable` branch, which is only updated for releases. The `main` branch is essentially the develop branch and contains all ongoing work. Releases should start as a new branch created off of `main`, upon which release related changes are made, such as updating the version number and documentation. The release branch should then be merged into the `stable` branch, creating the release. The `stable` branch should then be merged back into `main` to ensure that changes associated with the release are incorporated, and that the version tag is also visible on `main`.
 
-The primary benefit of this workflow is that hotfixes to released versions are possible. For example, if development has already progressed on the `master` branch when a major bug is discovered, we can fix the bug and push a patch release without being forced to include the latest developments into the release. To do so, the hotfix branch should be created from `stable`, the fixes applied, and then merged back into `stable` to create the release. The `stable` branch can then be merged into master again to ensure that the changes are on master.
+The primary benefit of this workflow is that hotfixes to released versions are possible. For example, if development has already progressed on the `main` branch when a major bug is discovered, we can fix the bug and push a patch release without being forced to include the latest developments into the release. To do so, the hotfix branch should be created from `stable`, the fixes applied, and then merged back into `stable` to create the release. The `stable` branch can then be merged into main again to ensure that the changes are on main.
 
 ## Release Creation
-1. When RMG-Py and/or RMG-database are ready for a new release, first create release branches off of `master`, i.e. vX.Y.Z. Development can continue on the `master` branches after the release branch has been created.
+1. When RMG-Py and/or RMG-database are ready for a new release, first create release branches off of `main`, i.e. vX.Y.Z. Development can continue on the `main` branches after the release branch has been created.
 2. Update all version numbers first, because a lot of the other files and functions queries these version numbers.
     - For RMG-Py: `RMG-Py/rmgpy/version.py`, RMG-database version requirement in `RMG-Py/.conda/meta.yaml` if necessary
     - For RMG-database: `RMG-database/setup.py` 
@@ -43,4 +43,4 @@ The primary benefit of this workflow is that hotfixes to released versions are p
 Items which are now automatically updated (but should be double checked):
 - Version number at http://reactionmechanismgenerator.github.io/
 - Version number at https://greengroup.mit.edu/reaction-mechanism-generator
-- Online documentation at http://reactionmechanismgenerator.github.io/RMG-Py/ (this is updated based on the master branch)
+- Online documentation at http://reactionmechanismgenerator.github.io/RMG-Py/ (this is updated based on the main branch)
