@@ -45,6 +45,9 @@ do
     if [ ! -z "$result" ]
         then echo $line
     fi
+    if [[ $(git diff $line | wc -l) -ne 13 ]];
+        then echo $line
+    fi
 done
 ```
 
