@@ -24,17 +24,18 @@ The primary benefit of this workflow is that hotfixes to released versions are p
 4. Make sure main copyright stamps to reflect year change if necessary in `RMG-Py/LICENSE.txt`. If an updated is needed, make the change in the LICENSE.txt file and then run `RMG-Py/utilities.py update-headers`. Make sure to review the changes in case there are any files which were processed incorrectly. Here's a script to help look for any files that changed more than just the one line:
 ```
 #!/bin/bash
-# You need to create a reference.txt file that contains an example git diff
+# Create a reference.txt file that contains an example git diff
 # with just the one line changed. This can be done with:
-#    git diff Arkane.py > example_file.txt
-#    tail -n 8 example_file.txt > reference.txt
-#
-# And also a file with the list of changed files:
-#    git diff --name-only > files_changed.txt
+git diff Arkane.py > example_file.txt
+tail -n 8 example_file.txt > reference.txt
+
+# Also make a file with the list of changed files:
+git diff --name-only > files_changed.txt
 
 my_file="files_changed.txt"
 lines=$(cat $my_file)
 
+echo "These files have more than one line changed (more than just the date in the license was changed)"
 for line in $lines
 do
     git diff $line > file_diff.txt
@@ -49,6 +50,11 @@ do
         then echo $line
     fi
 done
+
+# cleanup extra files
+rm example_file.txt
+rm reference.txt
+rm files_changed.txt
 ```
 
 5. Compile new PDF documentation from source for the release by going into documentation folder and using the command `make latexpdf`. If you have difficulty doing that you can alternatively run `make latex` to generate the latex files and run the latex using Overleaf or another software. Replace the previous documentation pdfs in the `RMG-Py/documentation` folder.  Create a commit that states that PDF documentation for release X.Y.Z has been updated. (Note that RMG-Py, PyDAS, and PyDQED repos all have documentation.  RMG-database does not.)
