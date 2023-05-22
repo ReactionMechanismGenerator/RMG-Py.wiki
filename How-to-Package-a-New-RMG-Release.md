@@ -26,7 +26,7 @@ The primary benefit of this workflow is that hotfixes to released versions are p
 #!/bin/bash
 # You need to create a reference.txt file that contains an example git diff
 # with just the one line changed. This can be done with:
-#    git diff example_file.txt
+#    git diff Arkane.py > example_file.txt
 #    tail -n 8 example_file.txt > reference.txt
 #
 # And also a file with the list of changed files:
