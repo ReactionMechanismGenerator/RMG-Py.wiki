@@ -3,6 +3,7 @@
 ### RMG
 - [[Transitioning from RMG 2 to RMG 3|Transitioning from RMG 2 to RMG 3]]
 - [[Contributor Guidelines|RMG Contributor Guidelines]]
+- [[Adding Regression Tests|Adding Regression Tests]]
 - [[Code Organization|Code Organization]]
 - [[Programming Style Guide|Programming Style Guide]]
 - [[Git Commit Style Guide|Git Commit Style Guide]]
