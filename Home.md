@@ -18,6 +18,7 @@ The purpose of this wiki is to provide information relevant for developers not f
 - [RMG Resources](https://rmg.mit.edu/resources): A collection of resources on how to use RMG, Git, and other relevant topics, including past RMG study group presentations and RMG workshop recordings.
 
 ## Developer Guides
+- [[Adding Regression Tests|Adding-Regression-Tests]]: Tutorial for adding regression testing to the Continuous Integration.
 - [[Next Generation RMG Ideas|Next-Generation-RMG-Ideas]]: Describe how RMG can be structured better in the future.
 - [[Troubleshooting Guide|Troubleshooting-guide]]: Try these commands if you run into an issue.
 - [[RMG Contributor Guidelines|RMG-Contributor-Guidelines]]: Process for contributing to RMG
