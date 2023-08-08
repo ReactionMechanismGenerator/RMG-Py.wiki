@@ -74,6 +74,7 @@ rm files_changed.txt
     - Automatic uploading of the binaries to Anaconda.org is enabled by an authentication token called `ANACONDA_TOKEN`. The current token will expire on 4/26/24, at which point an new token will need to be generated (either via Anaconda.org or from the command line).
 11. Some binary version of RMG dependencies which have an expiration date need also be updated. So far we have `mopac` to be updated.
 12. If the release had substantial updates, email this news to the relevant RMG user base along with the release notes and links for how to install.  Reference older release emails for details.  (Key groups: rmg-users mailing list, rmg_dev@mit.edu, Green Group, Comocheng Group, any users who have been emailing us in recent history).
+13. Don't forget to merge `stable` back into `main` at the end so that future releases built off `main` can be merged into `stable` without issue!
 
 Items which are now automatically updated (but should be double checked):
 - Version number at http://reactionmechanismgenerator.github.io/
