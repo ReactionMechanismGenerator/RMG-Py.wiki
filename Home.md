@@ -1,5 +1,6 @@
-# Welcome to the Official RMG Wiki/Developer's Guide
+> :warning: **Deprecation notice:** The information provided here is out-of-date and may not apply to current versions of RMG. [Documentation is currently being updated (see this PR).](https://github.com/ReactionMechanismGenerator/RMG-Py/pull/2703) This page will be hidden in the near future. For up-to-date documentation, please access the [Documentation](http://reactionmechanismgenerator.github.io/RMG-Py/). 
 
+# Welcome to the Official RMG Wiki/Developer's Guide
 
 The purpose of this wiki is to provide information relevant for developers not found in the documentation. For other information, please see the links below:
  
@@ -20,7 +21,6 @@ The purpose of this wiki is to provide information relevant for developers not f
 ## Developer Guides
 - [[Adding Regression Tests|Adding-Regression-Tests]]: Tutorial for adding regression testing to the Continuous Integration.
 - [[Next Generation RMG Ideas|Next-Generation-RMG-Ideas]]: Describe how RMG can be structured better in the future.
-- [[Troubleshooting Guide|Troubleshooting-guide]]: Try these commands if you run into an issue.
 - [[RMG Contributor Guidelines|RMG-Contributor-Guidelines]]: Process for contributing to RMG
 - [[RMG code organization explanations|code-organization]]: Explanations on the structure of RMG
 - [[Programming Style Guide|Programming-Style-Guide]]: How to capitalizeYourVariableNames etc.
